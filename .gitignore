@@ -1,0 +1,15 @@
+node_modules/
+test-output/
+output/
+.env
+.env.*
+*.key
+*.pem
+*.mp3
+*.wav
+*.mp4
+*.m4a
+*.mov
+.DS_Store
+Thumbs.db
+*.log

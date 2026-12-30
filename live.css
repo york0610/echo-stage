@@ -1,0 +1,205 @@
+:root{--aqua:#75efd4;--line:#353b44;--smoke:#aab5c2}
+header{gap:7px}
+header button{padding-inline:12px;white-space:nowrap}
+#liveMode,#clearRemote,#monitorAudio{display:flex;align-items:center;gap:9px;color:var(--aqua);background:#152d2b;border-color:#3b7669}
+#liveMode i{width:14px;height:14px;margin:0;transform:none;display:grid;background:linear-gradient(#172c2a,#172c2a) center / 2px 100% no-repeat,linear-gradient(#172c2a,#172c2a) center / 100% 2px no-repeat,var(--aqua);border-radius:2px}
+#liveMode[aria-pressed=true]{background:#213139}
+#liveMode[aria-pressed=true] i{background:none;border:solid var(--aqua);border-width:0 0 2px 2px;transform:rotate(45deg);width:10px;height:10px}
+body:not(.remote) #monitorAudio{display:none}
+#banks button:nth-child(n+5){border-color:#754456;color:#ff9dbe}
+#banks button:nth-child(n+5).active{background:#ff9dbe;color:#2b101e}
+#banks{flex-shrink:0}
+.cuebar #next{min-width:0}
+.cuebar #now{min-width:75px}
+#scenes button{min-width:0}
+button:focus-visible,input:focus-visible{outline:3px solid #f3f4ff;outline-offset:2px}
+body.live #panel>section:not(#livePanel),body.live nav{display:none}
+body.live:not(.remote):not(.focus) #view{height:clamp(166px,calc(100dvh - 706px),40vh);position:relative}
+.live:not(.remote) #panel *{scroll-margin-top:0}
+.live #panel{padding-block:8px 12px}
+.live #scenes{margin:7px 0 0}
+.live .transport{gap:8px}
+.live #still{display:none}
+#livePanel{display:grid;grid-template-columns:minmax(0,1.8fr) minmax(286px,1fr);gap:clamp(16px,2vw,32px);border-top:1px solid var(--line);margin-top:8px;padding-top:9px}
+.padSection,.beatSection{min-width:0;display:grid;grid-template-rows:auto 1fr;gap:10px}
+.padBar,.bpmRow,.loopBar{display:flex;align-items:center;justify-content:space-between;gap:8px}
+.legend{font-size:16px;letter-spacing:1px;white-space:nowrap}
+#padModes,#periods,.syncKeys{display:grid;grid-auto-flow:column;grid-auto-columns:1fr;gap:8px}
+#padModes{width:min(58%,336px)}
+#livePanel button{min-height:44px;padding:0 8px;touch-action:none;user-select:none;-webkit-user-select:none;-webkit-tap-highlight-color:transparent}
+#livePanel button:active{transform:none}
+#livePanel button:not(.hitPad)[aria-pressed=true],#monitorAudio[aria-pressed=true]{background:var(--aqua);color:#091e1b;border-color:var(--aqua)}
+#clearPads{color:#ffd4c0;background:#292326;border-color:#584144;white-space:nowrap}
+#liveStatus,#loopInfo{color:var(--aqua);font-size:14px;font-variant-numeric:tabular-nums}
+#padGrid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));grid-template-rows:repeat(4,minmax(70px,1fr));gap:10px;touch-action:none}
+#padGrid button{
+ position:relative;display:flex;align-items:center;justify-content:center;flex-direction:column;gap:5px;border-radius:10px;
+ color:var(--gel);border-color:color-mix(in srgb,var(--gel) 46%,#151b23);
+ background:linear-gradient(160deg,color-mix(in srgb,var(--gel) 18%,#171a20),color-mix(in srgb,var(--gel) 6%,#0d1014));
+ box-shadow:inset 0 1px #ffffff12,0 3px 0 #040608;overflow:hidden
+}
+#padGrid button::after{content:"";border-radius:3px 3px 0 0;background:currentColor;width:33%;height:3px;position:absolute;bottom:0}
+#padGrid button span{color:#f9fafc;font-weight:650;letter-spacing:1px;font-size:clamp(16px,1.2vw,21px)}
+#padGrid button>*{pointer-events:none}
+#padGrid svg{width:30px;height:24px;stroke:currentColor;stroke-width:2;fill:none;stroke-linecap:round;stroke-linejoin:round}
+#padGrid button:nth-child(-n+4) svg{stroke-width:4}
+#livePanel kbd,#padGrid small{position:absolute;top:7px;font:600 12px Consolas,monospace}
+#livePanel kbd{left:9px;opacity:.8}
+#padGrid small{right:8px;font-family:inherit}
+#padGrid button[aria-pressed=true]{border-color:var(--gel);box-shadow:inset 0 0 0 2px var(--gel)}
+#padGrid button:is(.contact,[aria-pressed=true]:not(.cycling),.cycling.lit){background:var(--gel);color:#0d1014;box-shadow:inset 0 0 0 2px #ffffff5c,0 0 16px color-mix(in srgb,var(--gel) 15%,transparent)}
+#padGrid button:is(.contact,[aria-pressed=true]:not(.cycling),.cycling.lit) span{color:inherit}
+.beatControls{background:#161a20;border:1px solid #30363e;border-radius:10px;padding:12px 16px;display:flex;flex-direction:column;justify-content:space-evenly;gap:9px}
+.bpmRow div{color:var(--smoke);font:600 13px Consolas,monospace}
+#bpmRead{font:700 40px/1 Consolas,monospace;letter-spacing:1px;color:#fff}
+#bpmRead.decimal{font-size:clamp(24px,3.3vw,38px)}
+.bpmRow{white-space:nowrap}
+.bpmRow button{width:52px;font-size:23px}
+#meter{display:flex;gap:6px}
+#meter i{height:7px;flex:1;border-radius:2px;background:#373e48}
+#meter i.beat{background:var(--aqua)}
+#meter i:first-child.beat{background:var(--mint)}
+#livePanel .syncKeys button{position:relative;min-height:74px;background:#263d3a;color:var(--aqua);border-color:#48766e;font:700 19px "Segoe UI","Microsoft JhengHei",sans-serif}
+#livePanel .syncKeys button:first-child{background:var(--mint);color:#281608;border-color:var(--mint);letter-spacing:1.3px}
+#livePanel .syncKeys button:active{filter:brightness(1.4)}
+.syncKeys small{display:block;font-size:13px;letter-spacing:.6px;margin-top:2px}
+.loopBar{font-size:14px;color:#e2e8ef}
+.liveFader{background:none;border:0;padding:0;font-weight:600;gap:0}
+.liveFader input{height:38px}
+.liveFader b{font-weight:600}
+.remote.live #padGrid{min-height:clamp(250px,calc(100dvh - 401px),680px)}
+.remote.live #panel{padding-block:8px}
+.remote header button{min-height:42px}
+.remote #livePanel kbd{display:none}
+.assistStrip{display:flex;align-items:center;gap:8px;margin-top:8px}
+.assistStrip button,.remote .assistStrip button{min-height:38px;font-size:14px;padding:0 13px}
+#assistToggle{border-color:#476964;color:var(--aqua);min-width:112px}
+#assistToggle[aria-pressed=true]{background:var(--aqua);color:#0a1b19}
+#musicInfo{font-size:14px;color:var(--smoke);font-variant-numeric:tabular-nums}
+#suggestion{margin-left:auto;color:#ffbdce;border-color:#63464e;background:#2b1c24}
+#quickColor{display:inline-flex;align-items:center;gap:8px}
+#quickColor i{width:17px;height:17px;border-radius:50%;border:1px solid #ffffff55}
+.sceneBar{display:flex;align-items:center;gap:8px;padding-top:8px}
+.sceneBar label{display:inline-flex;padding:0;font-size:15px;color:var(--mint);font-weight:700;background:none;border:0}
+.sceneBar select,.sceneBar button,.remote .sceneBar button{min-height:42px;font-size:15px;padding-inline:12px;white-space:nowrap}
+#sceneFade{color:var(--mint);border-color:#966940;background:#2d251e;font-weight:700}
+#sceneFade.cut{background:#482333;color:#ffabbe;border-color:#ca6280}
+#tone{display:flex;align-items:center;gap:8px;color:#e2e8f1}
+#tone.locked{border-color:#499386;color:var(--aqua)}
+#tone i{width:28px;height:16px;display:inline-block;border-radius:4px;border:1px solid #ffffff45}
+#punkRun{color:#ffb4c9;border-color:#89536a;background:#37212b;min-width:146px}
+#punkRun.running{background:#ffadca;color:#321220}
+@media(max-width:760px){
+ .sceneBar{display:grid;grid-template-columns:auto auto minmax(0,1fr);gap:6px}
+ .sceneBar .grow{display:none}
+ #punkLength{grid-column:span 2}
+ .sceneBar select,.sceneBar button,.remote .sceneBar button{padding-inline:6px;font-size:14px}
+ #tone{justify-content:center}
+ #tone i{width:16px}
+}
+.quickColors{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:6px}
+#content .quickColors button{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:5px;margin:0;padding:6px 4px;min-height:56px;font-size:14px}
+.quickColors i{width:100%;height:15px;border-radius:3px}
+.quickColors button[aria-pressed=true]{border-color:var(--aqua);box-shadow:0 0 0 1px var(--aqua)}
+@media(max-width:560px){.quickColors{grid-template-columns:repeat(4,minmax(0,1fr))}}
+#modal:has(.planRows){width:790px;max-width:96vw;max-height:95dvh;padding:16px 20px}
+#modal:has(.planRows) p{margin:7px 0}
+#modal:has(.planRows) #content>button{margin:3px 4px;padding-inline:10px}
+#content .previewSong{background:var(--aqua);color:#112522}
+.planFacts{display:grid;grid-template-columns:repeat(4,1fr);background:#10141a;border-radius:6px;padding:9px 14px;gap:6px;color:#aeb8c5;font-size:13px}
+.planFacts b{display:block;color:#fff;font:600 17px/1.5 "Segoe UI","Microsoft JhengHei",sans-serif}
+#energyMap{display:flex;height:62px;align-items:end;position:relative;background:#0b0e14;margin:7px 0;gap:1px}
+#content #energyMap button{border:0;border-radius:2px 2px 0 0;background:color-mix(in srgb,var(--hue) 75%,#131823);flex-basis:0;padding:0;min-height:0;margin:0;height:var(--power);box-shadow:inset 0 2px var(--hue)}
+#energyMap:after{content:"";position:absolute;top:0;bottom:0;left:var(--head);width:2px;background:#fff;pointer-events:none}
+.planRows{max-height:32dvh;overflow:auto;margin-top:10px}
+.planRows>div{display:grid;grid-template-columns:105px minmax(112px,1fr) repeat(3,10%) 24%;align-items:center;border-top:1px solid var(--line);text-align:center;min-width:515px;font-variant-numeric:tabular-nums}
+.planRows span{padding:5px;font-size:14px;background:linear-gradient(to right,color-mix(in srgb,var(--hue) 29%,transparent) var(--amount),#1a2026 var(--amount))}
+.planRows .sounding{background:#23353a;box-shadow:inset 3px 0 var(--aqua)}
+.planHeader{position:sticky;top:0;z-index:1;background:#151826;color:#c0ccda;padding:7px;font-size:13px}
+#content .planRows button{margin:3px 7px;padding-inline:4px}
+@media(min-width:760px) and (max-height:760px){
+ #energyMap{height:50px}
+ #modal:has(.planRows) p{margin:5px 0}
+ .planRows{max-height:34dvh}
+}
+@media(max-width:600px){.planFacts{grid-template-columns:repeat(2,1fr)}#modal:has(.planRows){padding:12px}}
+@media(max-width:760px){
+ .assistStrip{flex-wrap:wrap;gap:5px}
+ .assistStrip button,.remote .assistStrip button{padding-inline:8px}
+ #musicInfo{font-size:12px}
+}
+@media(max-width:1220px){
+ header{height:auto;min-height:52px;flex-wrap:wrap;padding-block:5px}
+ header button{padding-inline:9px}
+ #link{margin:0}
+ .cuebar #next{display:none}
+}
+@media(max-height:818px) and (min-width:761px){
+ .live .beatControls{padding-block:8px;gap:6px}
+ #livePanel .syncKeys button{min-height:60px}
+ .liveFader input{height:30px}
+ .live:not(.remote) #padGrid button{flex-direction:row;gap:10px}
+ .live:not(.remote) #padGrid svg{width:26px}
+ .live #scenes button{height:44px}
+}
+@media(max-width:950px){
+ #scenes button{padding-inline:5px;font-size:14px;gap:5px}
+ #scenes b{font-size:12px}
+ #livePanel{gap:12px;grid-template-columns:minmax(0,1.65fr) minmax(246px,1fr)}
+ .beatControls{padding:9px}
+ #banks{gap:4px}
+ #banks button{padding-inline:7px}
+ #padGrid{gap:8px}
+ #livePanel .padBar button{font-size:14px;padding:0 6px}
+ #padModes{gap:5px}
+ .cuebar{flex-wrap:wrap}
+ .live .legend{font-size:14px}
+}
+@media(min-width:761px) and (max-height:674px){
+ .remote.live #padGrid{height:max(234px,calc(100dvh - 373px));grid-template-rows:repeat(4,minmax(51px,1fr));gap:7px;min-height:0}
+ .remote.live #padGrid button{flex-direction:row;gap:8px}
+ .remote.live #padGrid svg{width:22px}
+ .remote.live #padGrid small{top:2px;right:5px;font-size:10px}
+ .remote.live .beatControls{gap:4px;padding-block:4px}
+ .remote.live #livePanel .syncKeys button{min-height:50px}
+ .remote.live .beatControls button,.remote.live .padBar button{min-height:39px!important}
+ .remote.live .sceneBar{padding-top:5px}
+ .remote.live .sceneBar :is(button,select){min-height:39px}
+ .remote.live #panel{padding-block:4px}
+ .remote.live #livePanel,.remote.live .cuebar{padding-top:5px;margin-top:5px}
+ .remote.live .padSection,.remote.live .beatSection{gap:6px}
+ .remote.live #bpmRead{font-size:27px}
+ .remote.live .assistStrip{margin-top:4px}
+ .remote.live #scenes button{height:42px}
+}
+@media(max-width:760px){
+ #livePanel{grid-template-columns:minmax(0,1fr)}
+ #padGrid{grid-template-rows:repeat(4,minmax(74px,1fr))}
+ .remote.live #padGrid{min-height:0}
+ .padBar .legend{display:none}
+ #padModes{width:69%}
+ .beatSection .padBar{display:none}
+ .beatControls{display:grid;grid-template-columns:1fr 1fr;gap:8px 14px}
+ .syncKeys{grid-column:2;grid-row:1/3}
+ #meter{grid-row:2;grid-column:1}
+ .loopBar{grid-row:3;grid-column:1}
+ .liveFader{grid-row:3/5;grid-column:2}
+ #periods{grid-row:4;grid-column:1;gap:4px}
+ #livePanel kbd{display:none}
+ header{gap:6px}
+ #banks{margin:0;flex-wrap:wrap;max-width:100%;width:100%}
+ #banks button{min-width:0;flex:auto;padding:0 4px}
+ .cuebar #now{max-width:45%}
+}
+@media(max-width:560px){
+ .live #panel{padding-inline:9px}
+ #padGrid{gap:6px}
+ #padGrid button span{font-size:14px}
+ #padGrid button svg{width:24px;height:20px}
+ #padGrid small{font-size:10px;top:1px;right:4px}
+ #padGrid button{padding-top:6px}
+ .beatControls{display:flex}
+ #scenes{gap:6px}
+ #scenes button{font-size:14px;gap:5px}
+ #livePanel button{padding-inline:4px}
+}

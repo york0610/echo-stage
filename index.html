@@ -1,0 +1,256 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>ECHO STAGE　舞台控台</title>
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="live.css">
+<link rel="stylesheet" href="editor.css">
+<link rel="stylesheet" href="performance.css">
+<link rel="stylesheet" href="console.css">
+</head>
+<body>
+<header>
+  <strong><i></i>ECHO<span> LX</span></strong>
+  <div id="modes" role="group" aria-label="工作模式">
+    <button id="designMode" aria-pressed="true"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 2v16M10 2v16M16 2v16M2 7h4m2 6h4m2-8h4"/></svg>調燈</button>
+    <button id="editMode" aria-pressed="false" aria-controls="cutWorkspace"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M2 4h7v4H2zM12 4h6v4h-6zM5 12h10v4H5zM10 1v18"/></svg>剪輯台</button>
+    <button id="liveMode" aria-pressed="false" aria-controls="livePanel"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M2 2h6v6H2zm10 0h6v6h-6zM2 12h6v6H2zm10 0h6v6h-6z"/></svg><span>現場打燈</span></button>
+  </div>
+  <span id="link" role="status">連線中</span><span id="rtt" title="平板至伺服器的來回時間"></span>
+  <div class="grow"></div>
+  <button id="clearRemote" hidden>清除打擊墊</button>
+  <span id="fps" class="local" title="3D 舞台每秒更新幀數"></span>
+  <select class="local" id="quality" aria-label="3D 預覽畫質"><option value="auto">自動畫質</option><option value="fast">流暢優先</option><option value="desk">控台優先</option><option value="fine">高細節</option></select>
+  <button id="audioPick" class="local">＋ 音樂</button>
+  <button id="monitorAudio" aria-pressed="false" disabled>平板監聽</button>
+  <button id="files" class="local">演出檔</button>
+  <button id="pair" class="local">平板配對</button>
+  <button id="language" type="button" lang="en">EN</button>
+  <button id="full">全螢幕</button>
+</header>
+<main>
+<section id="view" class="local">
+  <canvas id="stage" aria-label="3D 舞台，拖曳旋轉、滾輪縮放、雙擊復位"></canvas>
+  <div id="locator" hidden></div>
+  <div class="overlay"><span id="song">無音樂排練</span><button id="releaseLive" hidden title="解除所有控台的單燈接管，回到目前編排">解除接管</button><button id="focus">⛶　只看舞台</button></div>
+  <div id="cameras"><button data-camera="front">正面</button><button data-camera="deck">台口</button><button data-camera="angle">側視</button><button data-camera="high">俯視</button><button data-camera="floor">投影</button></div>
+</section>
+<section id="cutWorkspace" hidden aria-label="燈光剪輯台">
+  <section id="clipLibrary" class="cutPanel">
+    <div class="cutHeading"><h2>燈光素材</h2><select id="cutBank" aria-label="選擇預設庫"></select></div>
+    <div id="cutShelf"></div>
+    <div class="cutFoot"><button id="addCurrent">＋ 目前燈光</button><select id="cutLength" aria-label="預設片段長度"><option value="4">4 拍</option><option value="8" selected>8 拍</option><option value="16">16 拍</option><option value="32">32 拍</option><option value="64">64 拍</option></select></div>
+  </section>
+  <section id="clipDetails" class="cutPanel">
+    <div class="cutHeading"><h2 id="cutHeading">放入片段</h2><button id="cutDeselect">取消選取</button></div>
+    <form id="cutForm">
+      <label>燈軌<select id="cutLane"></select></label>
+      <label id="cutNameLabel">名稱<input id="cutName" type="text" maxlength="48" required></label>
+      <label>起點（秒）<input type="number" id="cutStart" step=".01" min="0" max="86400" required></label>
+      <label>長度（秒）<input type="number" id="cutSpan" step=".01" min=".1" max="86400" required></label>
+      <label>淡入（秒）<input type="number" id="cutIn" step=".1" min="0" max="10" required></label>
+      <label>淡出（秒）<input type="number" id="cutOut" step=".1" min="0" max="10" required></label>
+      <label>亮度（%）<input type="number" id="cutPower" min="0" max="100" required></label>
+      <label>片段配色<select id="cutHue"></select></label>
+      <button id="saveCut" type="submit">套用變更</button>
+    </form>
+    <div id="cutEmpty">
+      <label>放入燈軌<select id="newLane"></select></label>
+      <p>拖曳素材到燈軌，或點素材放在播放頭。拉動片段兩端可調整長度。</p>
+      <button id="openTone">歌曲主色調</button>
+      <button id="openAnalysis">音樂分析</button>
+    </div>
+  </section>
+  <section id="cutBoard">
+    <div id="cutToolbar">
+      <b id="cutTime">00:00.00</b>
+      <button id="cutUndo" title="復原 Ctrl+Z"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M7 4 2 9l5 5M2 9h10a5 5 0 0 1 5 5v2"/></svg>復原</button>
+      <button id="cutSplit" title="在播放頭分割 S"><svg viewBox="0 0 20 20" aria-hidden="true"><circle cx="5" cy="5" r="3"/><circle cx="5" cy="15" r="3"/><path d="M7 7l11 10M7 13 18 3"/></svg>分割</button>
+      <button id="cutCopy">複製</button><button id="cutDelete">刪除</button>
+      <button id="cutLoop" aria-pressed="false">循環試聽</button>
+      <div class="grow"></div>
+      <select id="cutSnap" aria-label="對齊方式"><option value="beat">吸附拍點</option><option value="second">整秒</option><option value="free">自由</option></select>
+      <button id="zoomOut" aria-label="縮小時間線">−</button><button id="zoomFit">全曲</button><button id="zoomIn" aria-label="放大時間線">＋</button>
+    </div>
+    <div id="cutScroll" tabindex="0" aria-label="音樂與燈光時間線">
+      <div id="cutTracks">
+        <div id="cutTop">
+          <div class="cutRow"><b id="rulerLabel">時間尺</b><div id="cutRuler"></div></div>
+          <div class="cutRow"><button id="waveLabel">音樂</button><div id="cutWave"><canvas></canvas><span></span></div></div>
+          <div class="cutRow"><button id="cueLabel">Cue 底層</button><div id="cueLane" class="cutRail"></div></div>
+        </div>
+        <div id="cutLanes"></div>
+        <div id="cutNeedle"></div>
+        <div id="cutGhost"></div>
+      </div>
+    </div>
+    <div id="cutStatus"><span id="cutInfo" role="status"></span><span id="cutCount"></span></div>
+  </section>
+</section>
+<div id="panel">
+<div class="transport">
+  <button id="zero" title="回到開頭">|◀</button><button id="play">▶ 播放</button>
+  <b id="time">00:00</b><div class="scrubber"><canvas id="musicStrip" width="1500" height="72" aria-hidden="true"></canvas><input aria-label="播放位置" type="range" min="0" max="60" step=".01" id="seek"></div><span id="end">01:00</span>
+  <button id="auto">自動</button><button id="still" aria-pressed="false" title="固定燈位，各燈維持推桿亮度。音樂和 VJ 繼續。快捷鍵 H">恆亮不動</button><button id="black">全黑</button>
+</div>
+<div class="assistStrip">
+  <button id="assistToggle" aria-pressed="false">跟拍輔助</button>
+  <button id="analysisBtn">音樂分析</button>
+  <button id="quickColor"><i aria-hidden="true"></i>換色</button>
+  <button id="livePatch" aria-pressed="false" class="performanceOnly">單燈接管</button>
+  <span id="musicInfo">手動對拍可用</span>
+  <b id="onAir" class="performanceOnly"></b>
+  <button id="suggestion" hidden></button>
+</div>
+<section id="livePanel" aria-label="現場打燈" hidden>
+  <div class="padSection">
+    <div class="padBar">
+      <b class="legend">即興打擊墊</b>
+      <div id="padModes" aria-label="觸發方式" role="group">
+        <button data-mode="hold" aria-pressed="true">按住</button>
+        <button data-mode="latch" aria-pressed="false">鎖定</button>
+        <button data-mode="loop" aria-pressed="false">循環</button>
+      </div>
+      <button id="clearPads"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M3 9a7 7 0 1 1 1 5M3 3v6h6"/></svg>清除效果</button>
+    </div>
+    <div id="padGrid"></div>
+  </div>
+  <div class="beatSection">
+    <div class="padBar">
+      <button class="legend" id="beatSource" title="切換音檔跟拍或手動對拍">手動對拍</button>
+      <span id="liveStatus"></span>
+    </div>
+    <div class="beatControls">
+      <div class="bpmRow">
+        <button id="djMinus" aria-label="現場 BPM 減一">−</button>
+        <div><strong id="bpmRead">120</strong> BPM</div>
+        <button id="djPlus" aria-label="現場 BPM 加一">＋</button>
+      </div>
+      <div id="meter" aria-label="四拍指示"><i>1</i><i>2</i><i>3</i><i>4</i></div>
+      <div class="syncKeys">
+        <button id="djTap">TAP <small>連按測速</small><kbd>T</kbd></button>
+        <button id="downbeat">第一拍 <small>立即對齊</small><kbd>G</kbd></button>
+      </div>
+      <div class="loopBar"><b>循環拍數</b><span id="loopInfo">每 4 拍</span></div>
+      <div id="periods" role="group" aria-label="循環拍數"></div>
+      <label class="liveFader">總亮度 <b id="levelRead">100%</b><input id="liveMaster" type="range" min="0" max="100" value="100" aria-label="現場總亮度"></label>
+    </div>
+  </div>
+</section>
+<div class="sceneBar" aria-label="換景設定">
+  <label for="sceneFade">過渡</label>
+  <select id="sceneFade" aria-label="換景過渡時間"></select>
+  <button id="tone" aria-label="選擇歌曲主色調"><i aria-hidden="true"></i><span>主色調</span></button>
+  <div id="liveStack" class="performanceOnly" aria-label="使用中的效果"></div>
+  <div class="grow"></div>
+  <select id="punkLength" aria-label="每組龐克預設的拍數"></select>
+  <button id="punkRun">▶ 龐克跑一輪</button>
+</div>
+<div class="cuebar row"><button id="back">◀ 上一段</button><button id="go">GO　▶</button><div id="now"></div><div id="next"></div><div class="grow"></div><div id="banks" class="row"></div></div>
+<div id="scenes"></div>
+<nav><button class="active" data-tab="lights">燈組</button><button data-tab="dynamics">動態設計</button><button data-tab="optical">光學特效</button><button data-tab="patch">選燈編程</button><button data-tab="vj">VJ 三幕</button><button data-tab="timeline">Cue 表</button><div class="grow"></div><button id="undo">復原</button><button id="save">儲存預設</button><button id="record">＋ 寫入 Cue</button></nav>
+<section id="lights">
+  <div class="mixerHead"><h3>燈組推桿</h3><div class="grow"></div><button id="goMotion">移動 1×　微調 ↗</button><button id="programShortcut">單燈微調 ↗</button></div>
+  <div class="bankTools" role="group" aria-label="調燈工具"><button data-tool="color" aria-pressed="true">色盤</button><button data-tool="motion">動作</button><button data-tool="beat">節奏</button><button data-tool="tempo">速度</button></div>
+  <div class="lighttop">
+    <div><h3>光束動作</h3><div id="patterns" class="row"></div></div>
+    <div><h3>燈光配色　<span id="colorName"></span></h3><div id="palettes" class="row"></div></div>
+    <div><h3>節拍 BPM</h3><div class="row"><button id="minus">−</button><button id="tap" title="跟著音樂連按四下">120 TAP</button><button id="plus">＋</button></div><p>跟著樂手連按 TAP。這裡調整演出檔的速度，現場打燈可另設手動對拍。</p></div>
+  </div>
+  <div id="sliders"></div>
+  <div id="fx"><div><h3>節奏效果</h3><div id="rhythms"></div></div><div><div id="multipliers" class="row"></div><div id="fadeBox"></div></div></div>
+</section>
+<section id="dynamics" hidden>
+  <div class="row designBar"><span id="designStatus"></span><div class="grow"></div><span>燈陣</span><select id="formationSelect" aria-label="燈陣"></select><button id="resetMotion">重設微調</button></div>
+  <div class="designGrid">
+    <div>
+      <div class="row"><h3>光束移動</h3><select id="moveSelect" aria-label="選擇光束動作"></select><div class="grow"></div><button id="reverse">反向</button></div>
+      <div id="moveRates" class="rates"></div>
+      <div class="monitor"><div><span>搖頭光束 · 俯視目標</span><b id="moveRead"></b></div><canvas id="aimMap" width="880" height="156" aria-label="搖頭光束的目標位置示意，不含單燈偏移"></canvas></div>
+      <div id="moveFaders" class="pair"></div>
+    </div>
+    <div>
+      <div class="row"><h3>明暗節奏</h3><select id="rhythmSelect" aria-label="選擇明暗節奏"></select><div class="grow"></div><span id="rateRead"></span></div>
+      <div id="pulseRates" class="rates"></div>
+      <div class="monitor"><div><span>調光比例 · 逐燈預覽</span><b id="depthRead"></b></div><canvas id="pulseMap" width="880" height="156" aria-label="明暗節奏的逐燈調光比例示意"></canvas></div>
+      <div id="pulseFaders" class="pair"></div>
+      <div class="row maskBar"><h3>節奏套用燈組</h3><div class="grow"></div><button id="allFx">全選</button><button id="noFx">清空</button><button id="defaultFx">預設</button></div>
+      <div id="fxGroups" class="choices"></div>
+    </div>
+  </div>
+  <p>點推桿數字可精確輸入。移動速度和反向影響搖頭光束及其他連動燈組，幅度、偏移和相位只套用到搖頭光束。逐燈相差可讓同排燈具依次動作。</p>
+</section>
+<section id="optical" hidden>
+  <div class="row toolbar"><h3>光學套用範圍</h3><div id="targets" class="row"></div><div class="grow"></div><button id="resetFx">清除特效</button></div>
+  <div class="fxGrid">
+    <div>
+      <h3>Gobo　圖案片</h3><div id="gobos" class="choices"></div><div id="goboFader"></div>
+      <h3>稜鏡分光</h3><div id="prisms" class="choices"></div><div id="prismFaders" class="pair"></div>
+    </div>
+    <div>
+      <h3>四邊切扉</h3>
+      <div id="blades" class="pair"></div>
+      <div id="bladeTurn"></div>
+      <h3>舞台煙霧</h3><div id="fog" class="pair"></div>
+    </div>
+    <div>
+      <h3>雷射模擬</h3><div id="lasers" class="choices"></div>
+      <div id="laserFaders"></div><div id="laserPalette" class="row"></div>
+    </div>
+  </div>
+  <p>切到「投影」鏡頭檢查 Gobo 和切扉。開啟對應燈組並提高光束寬度，圖案會更清楚。煙霧與雷射獨立控制。</p>
+</section>
+<section id="patch" hidden>
+  <div class="program">
+    <div class="fixtureList">
+      <div class="rackTitle"><h3>燈具分區</h3><button id="mapBtn">燈位圖</button></div>
+      <div id="groups"></div>
+      <div id="sets" class="row"></div>
+    </div>
+    <div class="fixtureMap">
+      <div class="rackTitle"><h3 id="fixtureName"></h3><b id="selectedCount"></b><div class="grow"></div><button id="single" aria-pressed="true">單選</button><button id="multi" aria-pressed="false">多選</button></div>
+      <div class="row selectBar"><button id="selectGroup">全組</button><button id="odd">奇數</button><button id="even">偶數</button><button id="deselect">清除選取</button><button id="locate">舞台定位</button></div>
+      <div id="ids"></div>
+      <div class="rackTitle pickRow"><button id="prevLamp" aria-label="上一盞">‹</button><button id="nextLamp" aria-label="下一盞">›</button><span id="picked"></span><button id="groupSave">＋ 存為群組</button></div>
+      <p id="info"></p>
+    </div>
+    <div class="fixtureInspector">
+      <div class="rackTitle"><h3 id="levelName">獨立亮度</h3><span id="levelMode"></span><div class="grow"></div><b id="unitRead"></b></div>
+      <div class="unitStrip"><button id="unitLess" aria-label="單燈減 0.1%">−</button><input type="range" id="unitLevel" min="0" max="100" step="0.1" aria-label="單燈亮度"><button id="unitMore" aria-label="單燈加 0.1%">＋</button></div>
+      <div class="unitActions"><button data-level="0">熄滅</button><button data-level="25">25%</button><button data-level="50">50%</button><button data-level="100">全亮</button><button id="followGroup">跟隨燈組</button></div>
+      <div id="programOnly">
+        <div class="rackTitle"><button id="isolate">只亮選燈</button><button id="seqBtn">編排追逐</button><button id="stopSeq">恆亮</button></div>
+        <div id="params"></div>
+        <div class="row gels"><input aria-label="自訂選燈色彩" type="color" id="gel" value="#ffac66"><button id="applyGel">套用顏色</button><button id="resetFixtures">還原選燈</button></div>
+      </div>
+      <div id="takeoverOnly"><p>接管期間，Cue 和剪輯片段會繼續播放。解除後回到當下燈光。</p><div id="overridden"></div><button id="clearLevels">解除全部接管</button></div>
+    </div>
+  </div>
+</section>
+<section id="vj" hidden>
+  <div class="row"><h3>輸出</h3><button class="active" data-side="both">三幕</button><button data-side="wings">左右</button><button data-side="L">左幕</button><button data-side="C">中幕</button><button data-side="R">右幕</button><span id="output"></span></div>
+  <div id="clips"></div>
+  <div class="row imageHead"><h3>圖片素材</h3><span>左右幕 9:16　中幕 16:9</span><div class="grow"></div><button data-fit="0">完整顯示</button><button data-fit="1">滿版裁切</button></div>
+  <div id="pictures"></div>
+  <input id="imageFile" type="file" accept="image/jpeg,image/png,image/webp" hidden>
+  <p id="imageNote">選擇輸出幕，再匯入圖片或點縮圖送出。圖片會儲存在主機並隨演出檔匯出。</p>
+  <div class="vjbottom"><div id="inks" class="row"></div><div id="vsliders"></div></div>
+  <div class="row textrow"><input type="text" id="card" maxlength="20" placeholder="輸入文字，套用至選定的螢幕"><button id="applyCard">送出字卡</button></div>
+  <div class="local row"><button id="vid0">＋ 載入影片 A</button><button id="vid1">＋ 載入影片 B</button><span>影片靜音循環，速度推桿控制內建圖案。</span></div>
+</section>
+<section id="timeline" hidden>
+  <div id="track"></div><div class="row"><b id="cueCount"></b><div class="grow"></div><button id="addCue">指定秒數新增</button><button id="clear">清空 Cue 表</button></div>
+  <div id="list"></div>
+  <p>點選 Cue 載入該段並暫停。編輯可改名稱、時間與漸變。GO 跳到下段，保留原來的播放或暫停狀態。</p>
+</section>
+</div>
+</main>
+<div id="toast" role="status" hidden></div>
+<dialog id="modal"><div class="row"><h2 id="title"></h2><div class="grow"></div><button onclick="this.closest('dialog').close()">關閉</button></div><div id="content"></div></dialog>
+<input type="file" accept="audio/*" id="music" hidden>
+<input type="file" accept="video/*" id="movie" hidden>
+<input type="file" accept=".json" id="import" hidden>
+<script src="interact.min.js"></script>
+<script type="module" src="app.js"></script>
+</body></html>

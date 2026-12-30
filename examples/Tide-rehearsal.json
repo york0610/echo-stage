@@ -1,0 +1,2947 @@
+{
+  "version": 3,
+  "media": [
+    null,
+    null,
+    null,
+    null
+  ],
+  "bank": [
+    {
+      "roof": 68,
+      "wing": 55,
+      "apron": 33,
+      "strip": 76,
+      "laser": 0,
+      "laserMode": 0,
+      "laserSpeed": 34,
+      "laserSpan": 52,
+      "laserColor": 3,
+      "smoke": 17,
+      "wind": 32,
+      "gobo": 0,
+      "spin": 0,
+      "opticTarget": 0,
+      "prism": 0,
+      "spread": 40,
+      "orbit": 22,
+      "bladeL": 0,
+      "bladeR": 0,
+      "bladeT": 0,
+      "bladeB": 0,
+      "bladeAngle": 0,
+      "fitL": 0,
+      "fitC": 0,
+      "fitR": 0,
+      "fxRate": 2,
+      "side": 58,
+      "profile": 37,
+      "back": 61,
+      "panel": 64,
+      "haze": 56,
+      "screenC": 7,
+      "mods": {},
+      "textL": "浪潮",
+      "textC": "ECHO",
+      "textR": "共鳴",
+      "palette": 4,
+      "pattern": 0,
+      "beam": 60,
+      "wash": 49,
+      "speed": 21,
+      "width": 22,
+      "screenL": 8,
+      "screenR": 8,
+      "vj": 94,
+      "rate": 30,
+      "ink": 1,
+      "front": 80,
+      "foot": 41,
+      "sky": 60,
+      "crowd": 83,
+      "pixel": 68,
+      "rhythm": 0,
+      "fade": 12
+    },
+    {
+      "roof": 10,
+      "wing": 0,
+      "apron": 0,
+      "strip": 26,
+      "laser": 0,
+      "laserMode": 0,
+      "laserSpeed": 34,
+      "laserSpan": 52,
+      "laserColor": 3,
+      "smoke": 20,
+      "wind": 32,
+      "gobo": 0,
+      "spin": 0,
+      "opticTarget": 0,
+      "prism": 0,
+      "spread": 40,
+      "orbit": 22,
+      "bladeL": 0,
+      "bladeR": 0,
+      "bladeT": 0,
+      "bladeB": 0,
+      "bladeAngle": 0,
+      "fitL": 0,
+      "fitC": 0,
+      "fitR": 0,
+      "fxRate": 2,
+      "side": 8,
+      "profile": 70,
+      "back": 30,
+      "panel": 18,
+      "haze": 56,
+      "screenC": 3,
+      "mods": {},
+      "textL": "浪潮",
+      "textC": "ECHO",
+      "textR": "共鳴",
+      "palette": 3,
+      "pattern": 7,
+      "beam": 38,
+      "wash": 64,
+      "speed": 20,
+      "width": 52,
+      "screenL": 1,
+      "screenR": 1,
+      "vj": 70,
+      "rate": 24,
+      "ink": 3,
+      "front": 87,
+      "foot": 25,
+      "sky": 12,
+      "crowd": 0,
+      "pixel": 34,
+      "rhythm": 4,
+      "fade": 20
+    },
+    {
+      "roof": 90,
+      "wing": 64,
+      "apron": 71,
+      "strip": 89,
+      "laser": 36,
+      "laserMode": 1,
+      "laserSpeed": 34,
+      "laserSpan": 52,
+      "laserColor": 15,
+      "smoke": 31,
+      "wind": 32,
+      "gobo": 0,
+      "spin": 0,
+      "opticTarget": 0,
+      "prism": 1,
+      "spread": 55,
+      "orbit": 22,
+      "bladeL": 0,
+      "bladeR": 0,
+      "bladeT": 0,
+      "bladeB": 0,
+      "bladeAngle": 0,
+      "fitL": 0,
+      "fitC": 0,
+      "fitR": 0,
+      "fxRate": 2,
+      "side": 89,
+      "profile": 40,
+      "back": 100,
+      "panel": 96,
+      "haze": 56,
+      "screenC": 2,
+      "mods": {},
+      "textL": "浪潮",
+      "textC": "ECHO",
+      "textR": "共鳴",
+      "palette": 7,
+      "pattern": 11,
+      "beam": 98,
+      "wash": 78,
+      "speed": 68,
+      "width": 26,
+      "screenL": 2,
+      "screenR": 2,
+      "vj": 88,
+      "rate": 65,
+      "ink": 1,
+      "front": 92,
+      "foot": 100,
+      "sky": 100,
+      "crowd": 82,
+      "pixel": 100,
+      "rhythm": 2,
+      "fade": 0
+    },
+    {
+      "roof": 0,
+      "wing": 50,
+      "apron": 62,
+      "strip": 42,
+      "laser": 0,
+      "laserMode": 0,
+      "laserSpeed": 34,
+      "laserSpan": 52,
+      "laserColor": 3,
+      "smoke": 45,
+      "wind": 32,
+      "gobo": 4,
+      "spin": 27,
+      "opticTarget": 0,
+      "prism": 0,
+      "spread": 40,
+      "orbit": 22,
+      "bladeL": 0,
+      "bladeR": 0,
+      "bladeT": 0,
+      "bladeB": 0,
+      "bladeAngle": 0,
+      "fitL": 0,
+      "fitC": 0,
+      "fitR": 0,
+      "fxRate": 2,
+      "side": 52,
+      "profile": 8,
+      "back": 56,
+      "panel": 32,
+      "haze": 56,
+      "screenC": 1,
+      "mods": {},
+      "textL": "浪潮",
+      "textC": "ECHO",
+      "textR": "共鳴",
+      "palette": 2,
+      "pattern": 5,
+      "beam": 65,
+      "wash": 48,
+      "speed": 25,
+      "width": 30,
+      "screenL": 3,
+      "screenR": 3,
+      "vj": 74,
+      "rate": 32,
+      "ink": 2,
+      "front": 34,
+      "foot": 78,
+      "sky": 58,
+      "crowd": 0,
+      "pixel": 89,
+      "rhythm": 6,
+      "fade": 8
+    },
+    {
+      "roof": 0,
+      "wing": 0,
+      "apron": 0,
+      "strip": 0,
+      "laser": 0,
+      "laserMode": 0,
+      "laserSpeed": 34,
+      "laserSpan": 52,
+      "laserColor": 3,
+      "smoke": 0,
+      "wind": 32,
+      "gobo": 5,
+      "spin": 14,
+      "opticTarget": 2,
+      "prism": 0,
+      "spread": 40,
+      "orbit": 22,
+      "bladeL": 22,
+      "bladeR": 22,
+      "bladeT": 0,
+      "bladeB": 0,
+      "bladeAngle": 0,
+      "fitL": 0,
+      "fitC": 0,
+      "fitR": 0,
+      "fxRate": 2,
+      "side": 0,
+      "profile": 99,
+      "back": 8,
+      "panel": 0,
+      "haze": 56,
+      "screenC": 6,
+      "mods": {},
+      "textL": "浪潮",
+      "textC": "ECHO",
+      "textR": "共鳴",
+      "palette": 4,
+      "pattern": 3,
+      "beam": 16,
+      "wash": 35,
+      "speed": 14,
+      "width": 17,
+      "screenL": 0,
+      "screenR": 0,
+      "vj": 55,
+      "rate": 18,
+      "ink": 4,
+      "front": 95,
+      "foot": 25,
+      "sky": 0,
+      "crowd": 0,
+      "pixel": 10,
+      "rhythm": 0,
+      "fade": 15
+    },
+    {
+      "roof": 100,
+      "wing": 68,
+      "apron": 66,
+      "strip": 86,
+      "laser": 0,
+      "laserMode": 0,
+      "laserSpeed": 34,
+      "laserSpan": 52,
+      "laserColor": 3,
+      "smoke": 0,
+      "wind": 32,
+      "gobo": 0,
+      "spin": 0,
+      "opticTarget": 0,
+      "prism": 0,
+      "spread": 40,
+      "orbit": 22,
+      "bladeL": 0,
+      "bladeR": 0,
+      "bladeT": 0,
+      "bladeB": 0,
+      "bladeAngle": 0,
+      "fitL": 0,
+      "fitC": 0,
+      "fitR": 0,
+      "fxRate": 2,
+      "side": 84,
+      "profile": 82,
+      "back": 90,
+      "panel": 76,
+      "haze": 56,
+      "screenC": 8,
+      "mods": {},
+      "textL": "浪潮",
+      "textC": "ECHO",
+      "textR": "共鳴",
+      "palette": 5,
+      "pattern": 6,
+      "beam": 85,
+      "wash": 80,
+      "speed": 32,
+      "width": 30,
+      "screenL": 1,
+      "screenR": 1,
+      "vj": 87,
+      "rate": 40,
+      "ink": 0,
+      "front": 100,
+      "foot": 95,
+      "sky": 90,
+      "crowd": 98,
+      "pixel": 100,
+      "rhythm": 8,
+      "fade": 10
+    },
+    {
+      "roof": 68,
+      "wing": 55,
+      "apron": 33,
+      "strip": 76,
+      "laser": 0,
+      "laserMode": 0,
+      "laserSpeed": 34,
+      "laserSpan": 52,
+      "laserColor": 3,
+      "smoke": 17,
+      "wind": 32,
+      "gobo": 0,
+      "spin": 0,
+      "opticTarget": 0,
+      "prism": 0,
+      "spread": 40,
+      "orbit": 22,
+      "bladeL": 0,
+      "bladeR": 0,
+      "bladeT": 0,
+      "bladeB": 0,
+      "bladeAngle": 0,
+      "fitL": 0,
+      "fitC": 0,
+      "fitR": 0,
+      "fxRate": 2,
+      "side": 8,
+      "profile": 37,
+      "back": 61,
+      "panel": 10,
+      "haze": 56,
+      "screenC": 8,
+      "mods": {
+        "401": {
+          "color": "#f5a367"
+        },
+        "402": {
+          "color": "#f5a367"
+        },
+        "403": {
+          "color": "#f5a367"
+        },
+        "404": {
+          "color": "#f5a367"
+        },
+        "405": {
+          "color": "#f5a367"
+        },
+        "406": {
+          "color": "#f5a367"
+        },
+        "407": {
+          "color": "#f5a367"
+        },
+        "408": {
+          "color": "#f5a367"
+        },
+        "409": {
+          "color": "#f5a367"
+        },
+        "410": {
+          "color": "#f5a367"
+        },
+        "411": {
+          "color": "#f5a367"
+        },
+        "412": {
+          "color": "#f5a367"
+        },
+        "701": {
+          "color": "#f5a367"
+        },
+        "702": {
+          "color": "#f5a367"
+        },
+        "703": {
+          "color": "#f5a367"
+        },
+        "704": {
+          "color": "#f5a367"
+        },
+        "705": {
+          "color": "#f5a367"
+        },
+        "706": {
+          "color": "#f5a367"
+        },
+        "707": {
+          "color": "#f5a367"
+        },
+        "708": {
+          "color": "#f5a367"
+        },
+        "709": {
+          "color": "#f5a367"
+        },
+        "710": {
+          "color": "#f5a367"
+        },
+        "711": {
+          "color": "#f5a367"
+        },
+        "712": {
+          "color": "#f5a367"
+        },
+        "713": {
+          "color": "#f5a367"
+        },
+        "714": {
+          "color": "#f5a367"
+        },
+        "715": {
+          "color": "#f5a367"
+        },
+        "716": {
+          "color": "#f5a367"
+        }
+      },
+      "textL": "潮聲",
+      "textC": "TIDE",
+      "textR": "現場",
+      "palette": 4,
+      "pattern": 0,
+      "beam": 20,
+      "wash": 49,
+      "speed": 21,
+      "width": 22,
+      "screenL": 8,
+      "screenR": 8,
+      "vj": 94,
+      "rate": 30,
+      "ink": 1,
+      "front": 80,
+      "foot": 41,
+      "sky": 0,
+      "crowd": 0,
+      "pixel": 68,
+      "rhythm": 0,
+      "fade": 25
+    },
+    {
+      "roof": 0,
+      "wing": 0,
+      "apron": 0,
+      "strip": 0,
+      "laser": 0,
+      "laserMode": 0,
+      "laserSpeed": 34,
+      "laserSpan": 52,
+      "laserColor": 3,
+      "smoke": 0,
+      "wind": 32,
+      "gobo": 5,
+      "spin": 14,
+      "opticTarget": 2,
+      "prism": 0,
+      "spread": 40,
+      "orbit": 22,
+      "bladeL": 22,
+      "bladeR": 22,
+      "bladeT": 0,
+      "bladeB": 0,
+      "bladeAngle": 0,
+      "fitL": 0,
+      "fitC": 0,
+      "fitR": 0,
+      "fxRate": 2,
+      "side": 3,
+      "profile": 97,
+      "back": 8,
+      "panel": 0,
+      "haze": 56,
+      "screenC": 7,
+      "mods": {
+        "901": {
+          "dim": 0
+        },
+        "902": {
+          "zoom": 11,
+          "color": "#ffd4a6"
+        },
+        "903": {
+          "dim": 0
+        },
+        "904": {
+          "dim": 0
+        },
+        "905": {
+          "zoom": 11,
+          "color": "#ffd4a6"
+        },
+        "906": {
+          "dim": 0
+        },
+        "907": {
+          "dim": 0
+        },
+        "908": {
+          "zoom": 11,
+          "color": "#ffd4a6"
+        },
+        "909": {
+          "dim": 0
+        },
+        "910": {
+          "dim": 0
+        },
+        "911": {
+          "zoom": 11,
+          "color": "#ffd4a6"
+        },
+        "912": {
+          "dim": 0
+        }
+      },
+      "textL": "浪潮",
+      "textC": "ECHO",
+      "textR": "共鳴",
+      "palette": 4,
+      "pattern": 3,
+      "beam": 0,
+      "wash": 24,
+      "speed": 14,
+      "width": 17,
+      "screenL": 0,
+      "screenR": 0,
+      "vj": 30,
+      "rate": 18,
+      "ink": 4,
+      "front": 40,
+      "foot": 25,
+      "sky": 0,
+      "crowd": 0,
+      "pixel": 10,
+      "rhythm": 0,
+      "fade": 18
+    },
+    {
+      "roof": 10,
+      "wing": 0,
+      "apron": 0,
+      "strip": 26,
+      "laser": 0,
+      "laserMode": 0,
+      "laserSpeed": 34,
+      "laserSpan": 52,
+      "laserColor": 3,
+      "smoke": 20,
+      "wind": 32,
+      "gobo": 0,
+      "spin": 0,
+      "opticTarget": 0,
+      "prism": 0,
+      "spread": 40,
+      "orbit": 22,
+      "bladeL": 0,
+      "bladeR": 0,
+      "bladeT": 0,
+      "bladeB": 0,
+      "bladeAngle": 0,
+      "fitL": 0,
+      "fitC": 0,
+      "fitR": 0,
+      "fxRate": 2,
+      "side": 72,
+      "profile": 70,
+      "back": 88,
+      "panel": 18,
+      "haze": 56,
+      "screenC": 1,
+      "mods": {
+        "113": {
+          "color": "#eeb978"
+        },
+        "114": {
+          "color": "#eeb978"
+        },
+        "115": {
+          "color": "#eeb978"
+        },
+        "116": {
+          "color": "#eeb978"
+        },
+        "117": {
+          "color": "#eeb978"
+        },
+        "118": {
+          "color": "#eeb978"
+        },
+        "119": {
+          "color": "#eeb978"
+        },
+        "120": {
+          "color": "#eeb978"
+        },
+        "121": {
+          "color": "#eeb978"
+        },
+        "122": {
+          "color": "#eeb978"
+        },
+        "123": {
+          "color": "#eeb978"
+        },
+        "124": {
+          "color": "#eeb978"
+        },
+        "801": {
+          "color": "#587aff"
+        },
+        "802": {
+          "color": "#587aff"
+        },
+        "803": {
+          "color": "#587aff"
+        },
+        "804": {
+          "color": "#587aff"
+        },
+        "805": {
+          "color": "#587aff"
+        },
+        "806": {
+          "color": "#587aff"
+        },
+        "807": {
+          "color": "#587aff"
+        },
+        "808": {
+          "color": "#587aff"
+        },
+        "809": {
+          "color": "#587aff"
+        },
+        "810": {
+          "color": "#587aff"
+        },
+        "811": {
+          "color": "#587aff"
+        },
+        "812": {
+          "color": "#587aff"
+        },
+        "813": {
+          "color": "#587aff"
+        },
+        "814": {
+          "color": "#587aff"
+        },
+        "815": {
+          "color": "#587aff"
+        },
+        "816": {
+          "color": "#587aff"
+        }
+      },
+      "textL": "浪潮",
+      "textC": "ECHO",
+      "textR": "共鳴",
+      "palette": 0,
+      "pattern": 0,
+      "beam": 38,
+      "wash": 64,
+      "speed": 16,
+      "width": 52,
+      "screenL": 1,
+      "screenR": 1,
+      "vj": 70,
+      "rate": 24,
+      "ink": 3,
+      "front": 87,
+      "foot": 25,
+      "sky": 42,
+      "crowd": 0,
+      "pixel": 34,
+      "rhythm": 4,
+      "fade": 20
+    },
+    {
+      "roof": 90,
+      "wing": 64,
+      "apron": 71,
+      "strip": 89,
+      "laser": 25,
+      "laserMode": 0,
+      "laserSpeed": 34,
+      "laserSpan": 68,
+      "laserColor": 15,
+      "smoke": 33,
+      "wind": 32,
+      "gobo": 0,
+      "spin": 0,
+      "opticTarget": 0,
+      "prism": 1,
+      "spread": 28,
+      "orbit": 22,
+      "bladeL": 0,
+      "bladeR": 0,
+      "bladeT": 0,
+      "bladeB": 0,
+      "bladeAngle": 0,
+      "fitL": 0,
+      "fitC": 0,
+      "fitR": 0,
+      "fxRate": 2,
+      "side": 89,
+      "profile": 40,
+      "back": 100,
+      "panel": 96,
+      "haze": 56,
+      "screenC": 7,
+      "mods": {
+        "101": {
+          "color": "#43b3ff"
+        },
+        "102": {
+          "color": "#ff7f50"
+        },
+        "103": {
+          "color": "#43b3ff"
+        },
+        "104": {
+          "color": "#ff7f50"
+        },
+        "105": {
+          "color": "#43b3ff"
+        },
+        "106": {
+          "color": "#ff7f50"
+        },
+        "107": {
+          "color": "#43b3ff"
+        },
+        "108": {
+          "color": "#ff7f50"
+        },
+        "109": {
+          "color": "#43b3ff"
+        },
+        "110": {
+          "color": "#ff7f50"
+        },
+        "111": {
+          "color": "#43b3ff"
+        },
+        "112": {
+          "color": "#ff7f50"
+        },
+        "501": {
+          "color": "#ff7f50"
+        },
+        "502": {
+          "color": "#ff7f50"
+        },
+        "503": {
+          "color": "#ff7f50"
+        },
+        "504": {
+          "color": "#ff7f50"
+        },
+        "505": {
+          "color": "#ff7f50"
+        },
+        "506": {
+          "color": "#ff7f50"
+        },
+        "507": {
+          "color": "#43b3ff"
+        },
+        "508": {
+          "color": "#43b3ff"
+        },
+        "509": {
+          "color": "#43b3ff"
+        },
+        "510": {
+          "color": "#43b3ff"
+        },
+        "511": {
+          "color": "#43b3ff"
+        },
+        "512": {
+          "color": "#43b3ff"
+        }
+      },
+      "textL": "浪潮",
+      "textC": "ECHO",
+      "textR": "共鳴",
+      "palette": 7,
+      "pattern": 11,
+      "beam": 98,
+      "wash": 78,
+      "speed": 68,
+      "width": 26,
+      "screenL": 3,
+      "screenR": 3,
+      "vj": 88,
+      "rate": 65,
+      "ink": 1,
+      "front": 92,
+      "foot": 100,
+      "sky": 90,
+      "crowd": 82,
+      "pixel": 100,
+      "rhythm": 2,
+      "fade": 3
+    },
+    {
+      "roof": 0,
+      "wing": 0,
+      "apron": 0,
+      "strip": 0,
+      "laser": 0,
+      "laserMode": 0,
+      "laserSpeed": 34,
+      "laserSpan": 52,
+      "laserColor": 3,
+      "smoke": 0,
+      "wind": 32,
+      "gobo": 5,
+      "spin": 14,
+      "opticTarget": 2,
+      "prism": 0,
+      "spread": 40,
+      "orbit": 22,
+      "bladeL": 22,
+      "bladeR": 22,
+      "bladeT": 0,
+      "bladeB": 0,
+      "bladeAngle": 0,
+      "fitL": 0,
+      "fitC": 0,
+      "fitR": 0,
+      "fxRate": 2,
+      "side": 14,
+      "profile": 90,
+      "back": 35,
+      "panel": 0,
+      "haze": 56,
+      "screenC": 3,
+      "mods": {
+        "901": {
+          "color": "#ffe3ad",
+          "zoom": 14
+        },
+        "902": {
+          "dim": 0
+        },
+        "903": {
+          "color": "#ffe3ad",
+          "zoom": 14
+        },
+        "904": {
+          "color": "#ffe3ad",
+          "zoom": 14
+        },
+        "905": {
+          "dim": 0
+        },
+        "906": {
+          "color": "#ffe3ad",
+          "zoom": 14
+        },
+        "907": {
+          "color": "#ffe3ad",
+          "zoom": 14
+        },
+        "908": {
+          "dim": 0
+        },
+        "909": {
+          "color": "#ffe3ad",
+          "zoom": 14
+        },
+        "910": {
+          "color": "#ffe3ad",
+          "zoom": 14
+        },
+        "911": {
+          "dim": 0
+        },
+        "912": {
+          "color": "#ffe3ad",
+          "zoom": 14
+        }
+      },
+      "textL": "浪潮",
+      "textC": "ECHO",
+      "textR": "共鳴",
+      "palette": 4,
+      "pattern": 3,
+      "beam": 16,
+      "wash": 35,
+      "speed": 14,
+      "width": 17,
+      "screenL": 0,
+      "screenR": 0,
+      "vj": 55,
+      "rate": 18,
+      "ink": 4,
+      "front": 95,
+      "foot": 25,
+      "sky": 0,
+      "crowd": 0,
+      "pixel": 68,
+      "rhythm": 0,
+      "fade": 9
+    },
+    {
+      "roof": 100,
+      "wing": 68,
+      "apron": 66,
+      "strip": 86,
+      "laser": 0,
+      "laserMode": 0,
+      "laserSpeed": 34,
+      "laserSpan": 52,
+      "laserColor": 3,
+      "smoke": 0,
+      "wind": 32,
+      "gobo": 0,
+      "spin": 0,
+      "opticTarget": 0,
+      "prism": 0,
+      "spread": 40,
+      "orbit": 22,
+      "bladeL": 0,
+      "bladeR": 0,
+      "bladeT": 0,
+      "bladeB": 0,
+      "bladeAngle": 0,
+      "fitL": 0,
+      "fitC": 0,
+      "fitR": 0,
+      "fxRate": 2,
+      "side": 84,
+      "profile": 82,
+      "back": 90,
+      "panel": 76,
+      "haze": 56,
+      "screenC": 8,
+      "mods": {},
+      "textL": "謝謝",
+      "textC": "TIDE",
+      "textR": "再見",
+      "palette": 4,
+      "pattern": 6,
+      "beam": 85,
+      "wash": 80,
+      "speed": 32,
+      "width": 30,
+      "screenL": 8,
+      "screenR": 8,
+      "vj": 87,
+      "rate": 40,
+      "ink": 0,
+      "front": 100,
+      "foot": 95,
+      "sky": 69,
+      "crowd": 80,
+      "pixel": 100,
+      "rhythm": 8,
+      "fade": 31
+    },
+    {
+      "roof": 0,
+      "wing": 0,
+      "apron": 0,
+      "strip": 0,
+      "laser": 0,
+      "laserMode": 0,
+      "laserSpeed": 34,
+      "laserSpan": 52,
+      "laserColor": 3,
+      "smoke": 0,
+      "wind": 32,
+      "gobo": 1,
+      "spin": 20,
+      "opticTarget": 2,
+      "prism": 0,
+      "spread": 40,
+      "orbit": 22,
+      "bladeL": 0,
+      "bladeR": 0,
+      "bladeT": 0,
+      "bladeB": 0,
+      "bladeAngle": 0,
+      "fitL": 0,
+      "fitC": 0,
+      "fitR": 0,
+      "fxRate": 2,
+      "side": 0,
+      "profile": 92,
+      "back": 0,
+      "panel": 0,
+      "haze": 12,
+      "screenC": 6,
+      "mods": {
+        "901": {
+          "zoom": 10
+        },
+        "902": {
+          "zoom": 10,
+          "dim": 0
+        },
+        "903": {
+          "zoom": 10,
+          "dim": 0
+        },
+        "904": {
+          "zoom": 10,
+          "dim": 0
+        },
+        "905": {
+          "zoom": 10
+        },
+        "906": {
+          "zoom": 10,
+          "dim": 0
+        },
+        "907": {
+          "zoom": 10,
+          "dim": 0
+        },
+        "908": {
+          "zoom": 10,
+          "dim": 0
+        },
+        "909": {
+          "zoom": 10
+        },
+        "910": {
+          "zoom": 10,
+          "dim": 0
+        },
+        "911": {
+          "zoom": 10,
+          "dim": 0
+        },
+        "912": {
+          "zoom": 10,
+          "dim": 0
+        }
+      },
+      "textL": "浪潮",
+      "textC": "ECHO",
+      "textR": "共鳴",
+      "palette": 8,
+      "pattern": 3,
+      "beam": 0,
+      "wash": 7,
+      "speed": 14,
+      "width": 17,
+      "screenL": 0,
+      "screenR": 0,
+      "vj": 12,
+      "rate": 18,
+      "ink": 4,
+      "front": 0,
+      "foot": 0,
+      "sky": 0,
+      "crowd": 0,
+      "pixel": 10,
+      "rhythm": 0,
+      "fade": 15
+    },
+    {
+      "roof": 0,
+      "wing": 0,
+      "apron": 0,
+      "strip": 0,
+      "laser": 0,
+      "laserMode": 0,
+      "laserSpeed": 34,
+      "laserSpan": 52,
+      "laserColor": 3,
+      "smoke": 0,
+      "wind": 32,
+      "gobo": 0,
+      "spin": 0,
+      "opticTarget": 2,
+      "prism": 0,
+      "spread": 40,
+      "orbit": 22,
+      "bladeL": 56,
+      "bladeR": 56,
+      "bladeT": 19,
+      "bladeB": 19,
+      "bladeAngle": 32,
+      "fitL": 0,
+      "fitC": 0,
+      "fitR": 0,
+      "fxRate": 2,
+      "side": 0,
+      "profile": 92,
+      "back": 0,
+      "panel": 0,
+      "haze": 12,
+      "screenC": 6,
+      "mods": {
+        "901": {
+          "zoom": 9
+        },
+        "902": {
+          "zoom": 9,
+          "dim": 0
+        },
+        "903": {
+          "zoom": 9,
+          "dim": 0
+        },
+        "904": {
+          "zoom": 9
+        },
+        "905": {
+          "zoom": 9,
+          "dim": 0
+        },
+        "906": {
+          "zoom": 9,
+          "dim": 0
+        },
+        "907": {
+          "zoom": 9,
+          "dim": 0
+        },
+        "908": {
+          "zoom": 9,
+          "dim": 0
+        },
+        "909": {
+          "zoom": 9
+        },
+        "910": {
+          "zoom": 9,
+          "dim": 0
+        },
+        "911": {
+          "zoom": 9,
+          "dim": 0
+        },
+        "912": {
+          "zoom": 9
+        }
+      },
+      "textL": "浪潮",
+      "textC": "ECHO",
+      "textR": "共鳴",
+      "palette": 11,
+      "pattern": 3,
+      "beam": 0,
+      "wash": 7,
+      "speed": 14,
+      "width": 17,
+      "screenL": 0,
+      "screenR": 0,
+      "vj": 12,
+      "rate": 18,
+      "ink": 4,
+      "front": 0,
+      "foot": 0,
+      "sky": 0,
+      "crowd": 0,
+      "pixel": 10,
+      "rhythm": 0,
+      "fade": 15
+    },
+    {
+      "roof": 10,
+      "wing": 0,
+      "apron": 0,
+      "strip": 26,
+      "laser": 0,
+      "laserMode": 0,
+      "laserSpeed": 34,
+      "laserSpan": 52,
+      "laserColor": 3,
+      "smoke": 19,
+      "wind": 32,
+      "gobo": 0,
+      "spin": 0,
+      "opticTarget": 0,
+      "prism": 2,
+      "spread": 47,
+      "orbit": 30,
+      "bladeL": 0,
+      "bladeR": 0,
+      "bladeT": 0,
+      "bladeB": 0,
+      "bladeAngle": 0,
+      "fitL": 0,
+      "fitC": 0,
+      "fitR": 0,
+      "fxRate": 2,
+      "side": 8,
+      "profile": 70,
+      "back": 30,
+      "panel": 18,
+      "haze": 83,
+      "screenC": 7,
+      "mods": {},
+      "textL": "浪潮",
+      "textC": "ECHO",
+      "textR": "共鳴",
+      "palette": 8,
+      "pattern": 6,
+      "beam": 92,
+      "wash": 64,
+      "speed": 37,
+      "width": 10,
+      "screenL": 1,
+      "screenR": 1,
+      "vj": 70,
+      "rate": 24,
+      "ink": 3,
+      "front": 87,
+      "foot": 25,
+      "sky": 12,
+      "crowd": 0,
+      "pixel": 34,
+      "rhythm": 4,
+      "fade": 20
+    },
+    {
+      "roof": 0,
+      "wing": 50,
+      "apron": 91,
+      "strip": 42,
+      "laser": 0,
+      "laserMode": 0,
+      "laserSpeed": 34,
+      "laserSpan": 52,
+      "laserColor": 3,
+      "smoke": 91,
+      "wind": 61,
+      "gobo": 0,
+      "spin": 27,
+      "opticTarget": 0,
+      "prism": 0,
+      "spread": 40,
+      "orbit": 22,
+      "bladeL": 0,
+      "bladeR": 0,
+      "bladeT": 0,
+      "bladeB": 0,
+      "bladeAngle": 0,
+      "fitL": 0,
+      "fitC": 0,
+      "fitR": 0,
+      "fxRate": 2,
+      "side": 52,
+      "profile": 0,
+      "back": 98,
+      "panel": 32,
+      "haze": 65,
+      "screenC": 1,
+      "mods": {},
+      "textL": "浪潮",
+      "textC": "ECHO",
+      "textR": "共鳴",
+      "palette": 11,
+      "pattern": 5,
+      "beam": 25,
+      "wash": 48,
+      "speed": 25,
+      "width": 30,
+      "screenL": 3,
+      "screenR": 3,
+      "vj": 74,
+      "rate": 32,
+      "ink": 2,
+      "front": 34,
+      "foot": 54,
+      "sky": 58,
+      "crowd": 0,
+      "pixel": 89,
+      "rhythm": 6,
+      "fade": 8
+    },
+    {
+      "roof": 10,
+      "wing": 0,
+      "apron": 0,
+      "strip": 26,
+      "laser": 80,
+      "laserMode": 2,
+      "laserSpeed": 25,
+      "laserSpan": 53,
+      "laserColor": 14,
+      "smoke": 30,
+      "wind": 32,
+      "gobo": 0,
+      "spin": 0,
+      "opticTarget": 0,
+      "prism": 0,
+      "spread": 40,
+      "orbit": 22,
+      "bladeL": 0,
+      "bladeR": 0,
+      "bladeT": 0,
+      "bladeB": 0,
+      "bladeAngle": 0,
+      "fitL": 0,
+      "fitC": 0,
+      "fitR": 0,
+      "fxRate": 2,
+      "side": 10,
+      "profile": 70,
+      "back": 30,
+      "panel": 18,
+      "haze": 87,
+      "screenC": 2,
+      "mods": {},
+      "textL": "浪潮",
+      "textC": "ECHO",
+      "textR": "共鳴",
+      "palette": 3,
+      "pattern": 7,
+      "beam": 0,
+      "wash": 64,
+      "speed": 20,
+      "width": 52,
+      "screenL": 1,
+      "screenR": 1,
+      "vj": 32,
+      "rate": 24,
+      "ink": 3,
+      "front": 87,
+      "foot": 25,
+      "sky": 12,
+      "crowd": 0,
+      "pixel": 34,
+      "rhythm": 4,
+      "fade": 20
+    },
+    {
+      "roof": 60,
+      "wing": 61,
+      "apron": 0,
+      "strip": 74,
+      "laser": 62,
+      "laserMode": 1,
+      "laserSpeed": 40,
+      "laserSpan": 74,
+      "laserColor": 8,
+      "smoke": 20,
+      "wind": 32,
+      "gobo": 0,
+      "spin": 0,
+      "opticTarget": 0,
+      "prism": 0,
+      "spread": 40,
+      "orbit": 22,
+      "bladeL": 0,
+      "bladeR": 0,
+      "bladeT": 0,
+      "bladeB": 0,
+      "bladeAngle": 0,
+      "fitL": 0,
+      "fitC": 0,
+      "fitR": 0,
+      "fxRate": 2,
+      "side": 8,
+      "profile": 70,
+      "back": 30,
+      "panel": 18,
+      "haze": 56,
+      "screenC": 3,
+      "mods": {},
+      "textL": "浪潮",
+      "textC": "ECHO",
+      "textR": "共鳴",
+      "palette": 8,
+      "pattern": 9,
+      "beam": 48,
+      "wash": 64,
+      "speed": 20,
+      "width": 52,
+      "screenL": 1,
+      "screenR": 1,
+      "vj": 70,
+      "rate": 24,
+      "ink": 3,
+      "front": 87,
+      "foot": 25,
+      "sky": 12,
+      "crowd": 0,
+      "pixel": 34,
+      "rhythm": 4,
+      "fade": 20
+    },
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
+  ],
+  "names": [
+    "開場",
+    "主歌",
+    "副歌",
+    "間奏",
+    "獨奏",
+    "謝幕",
+    "暖場字卡",
+    "主唱暖區",
+    "海岸逆光",
+    "副歌雙色",
+    "吉他段落",
+    "謝幕留字",
+    "星芒投影",
+    "切扉斜窗",
+    "六稜鏡",
+    "煙霧逆光",
+    "雷射隧道",
+    "交叉光網",
+    "",
+    "",
+    "",
+    "",
+    "",
+    ""
+  ],
+  "cues": [
+    {
+      "at": 0,
+      "slot": 6,
+      "name": "暖場字卡",
+      "look": {
+        "roof": 68,
+        "wing": 55,
+        "apron": 33,
+        "strip": 76,
+        "laser": 0,
+        "laserMode": 0,
+        "laserSpeed": 34,
+        "laserSpan": 52,
+        "laserColor": 3,
+        "smoke": 17,
+        "wind": 32,
+        "gobo": 0,
+        "spin": 0,
+        "opticTarget": 0,
+        "prism": 0,
+        "spread": 40,
+        "orbit": 22,
+        "bladeL": 0,
+        "bladeR": 0,
+        "bladeT": 0,
+        "bladeB": 0,
+        "bladeAngle": 0,
+        "fitL": 0,
+        "fitC": 0,
+        "fitR": 0,
+        "fxRate": 2,
+        "side": 8,
+        "profile": 37,
+        "back": 61,
+        "panel": 10,
+        "haze": 56,
+        "screenC": 8,
+        "mods": {
+          "401": {
+            "color": "#f5a367"
+          },
+          "402": {
+            "color": "#f5a367"
+          },
+          "403": {
+            "color": "#f5a367"
+          },
+          "404": {
+            "color": "#f5a367"
+          },
+          "405": {
+            "color": "#f5a367"
+          },
+          "406": {
+            "color": "#f5a367"
+          },
+          "407": {
+            "color": "#f5a367"
+          },
+          "408": {
+            "color": "#f5a367"
+          },
+          "409": {
+            "color": "#f5a367"
+          },
+          "410": {
+            "color": "#f5a367"
+          },
+          "411": {
+            "color": "#f5a367"
+          },
+          "412": {
+            "color": "#f5a367"
+          },
+          "701": {
+            "color": "#f5a367"
+          },
+          "702": {
+            "color": "#f5a367"
+          },
+          "703": {
+            "color": "#f5a367"
+          },
+          "704": {
+            "color": "#f5a367"
+          },
+          "705": {
+            "color": "#f5a367"
+          },
+          "706": {
+            "color": "#f5a367"
+          },
+          "707": {
+            "color": "#f5a367"
+          },
+          "708": {
+            "color": "#f5a367"
+          },
+          "709": {
+            "color": "#f5a367"
+          },
+          "710": {
+            "color": "#f5a367"
+          },
+          "711": {
+            "color": "#f5a367"
+          },
+          "712": {
+            "color": "#f5a367"
+          },
+          "713": {
+            "color": "#f5a367"
+          },
+          "714": {
+            "color": "#f5a367"
+          },
+          "715": {
+            "color": "#f5a367"
+          },
+          "716": {
+            "color": "#f5a367"
+          }
+        },
+        "textL": "潮聲",
+        "textC": "TIDE",
+        "textR": "現場",
+        "palette": 4,
+        "pattern": 0,
+        "beam": 20,
+        "wash": 49,
+        "speed": 21,
+        "width": 22,
+        "screenL": 8,
+        "screenR": 8,
+        "vj": 94,
+        "rate": 30,
+        "ink": 1,
+        "front": 80,
+        "foot": 41,
+        "sky": 0,
+        "crowd": 0,
+        "pixel": 68,
+        "rhythm": 0,
+        "fade": 25
+      }
+    },
+    {
+      "at": 8,
+      "slot": 0,
+      "name": "鼓點進場",
+      "look": {
+        "roof": 68,
+        "wing": 55,
+        "apron": 33,
+        "strip": 76,
+        "laser": 0,
+        "laserMode": 0,
+        "laserSpeed": 34,
+        "laserSpan": 52,
+        "laserColor": 3,
+        "smoke": 17,
+        "wind": 32,
+        "gobo": 0,
+        "spin": 0,
+        "opticTarget": 0,
+        "prism": 0,
+        "spread": 40,
+        "orbit": 22,
+        "bladeL": 0,
+        "bladeR": 0,
+        "bladeT": 0,
+        "bladeB": 0,
+        "bladeAngle": 0,
+        "fitL": 0,
+        "fitC": 0,
+        "fitR": 0,
+        "fxRate": 2,
+        "side": 58,
+        "profile": 37,
+        "back": 61,
+        "panel": 64,
+        "haze": 56,
+        "screenC": 7,
+        "mods": {},
+        "textL": "浪潮",
+        "textC": "ECHO",
+        "textR": "共鳴",
+        "palette": 4,
+        "pattern": 0,
+        "beam": 60,
+        "wash": 49,
+        "speed": 21,
+        "width": 22,
+        "screenL": 8,
+        "screenR": 8,
+        "vj": 94,
+        "rate": 30,
+        "ink": 1,
+        "front": 80,
+        "foot": 41,
+        "sky": 60,
+        "crowd": 83,
+        "pixel": 68,
+        "rhythm": 0,
+        "fade": 12
+      }
+    },
+    {
+      "at": 16,
+      "slot": 7,
+      "name": "主唱第一句",
+      "look": {
+        "roof": 0,
+        "wing": 0,
+        "apron": 0,
+        "strip": 0,
+        "laser": 0,
+        "laserMode": 0,
+        "laserSpeed": 34,
+        "laserSpan": 52,
+        "laserColor": 3,
+        "smoke": 0,
+        "wind": 32,
+        "gobo": 5,
+        "spin": 14,
+        "opticTarget": 2,
+        "prism": 0,
+        "spread": 40,
+        "orbit": 22,
+        "bladeL": 22,
+        "bladeR": 22,
+        "bladeT": 0,
+        "bladeB": 0,
+        "bladeAngle": 0,
+        "fitL": 0,
+        "fitC": 0,
+        "fitR": 0,
+        "fxRate": 2,
+        "side": 3,
+        "profile": 97,
+        "back": 8,
+        "panel": 0,
+        "haze": 56,
+        "screenC": 7,
+        "mods": {
+          "901": {
+            "dim": 0
+          },
+          "902": {
+            "zoom": 11,
+            "color": "#ffd4a6"
+          },
+          "903": {
+            "dim": 0
+          },
+          "904": {
+            "dim": 0
+          },
+          "905": {
+            "zoom": 11,
+            "color": "#ffd4a6"
+          },
+          "906": {
+            "dim": 0
+          },
+          "907": {
+            "dim": 0
+          },
+          "908": {
+            "zoom": 11,
+            "color": "#ffd4a6"
+          },
+          "909": {
+            "dim": 0
+          },
+          "910": {
+            "dim": 0
+          },
+          "911": {
+            "zoom": 11,
+            "color": "#ffd4a6"
+          },
+          "912": {
+            "dim": 0
+          }
+        },
+        "textL": "浪潮",
+        "textC": "ECHO",
+        "textR": "共鳴",
+        "palette": 4,
+        "pattern": 3,
+        "beam": 0,
+        "wash": 24,
+        "speed": 14,
+        "width": 17,
+        "screenL": 0,
+        "screenR": 0,
+        "vj": 30,
+        "rate": 18,
+        "ink": 4,
+        "front": 40,
+        "foot": 25,
+        "sky": 0,
+        "crowd": 0,
+        "pixel": 10,
+        "rhythm": 0,
+        "fade": 18
+      }
+    },
+    {
+      "at": 41,
+      "slot": 8,
+      "name": "預副歌逆光",
+      "look": {
+        "roof": 10,
+        "wing": 0,
+        "apron": 0,
+        "strip": 26,
+        "laser": 0,
+        "laserMode": 0,
+        "laserSpeed": 34,
+        "laserSpan": 52,
+        "laserColor": 3,
+        "smoke": 20,
+        "wind": 32,
+        "gobo": 0,
+        "spin": 0,
+        "opticTarget": 0,
+        "prism": 0,
+        "spread": 40,
+        "orbit": 22,
+        "bladeL": 0,
+        "bladeR": 0,
+        "bladeT": 0,
+        "bladeB": 0,
+        "bladeAngle": 0,
+        "fitL": 0,
+        "fitC": 0,
+        "fitR": 0,
+        "fxRate": 2,
+        "side": 72,
+        "profile": 70,
+        "back": 88,
+        "panel": 18,
+        "haze": 56,
+        "screenC": 1,
+        "mods": {
+          "113": {
+            "color": "#eeb978"
+          },
+          "114": {
+            "color": "#eeb978"
+          },
+          "115": {
+            "color": "#eeb978"
+          },
+          "116": {
+            "color": "#eeb978"
+          },
+          "117": {
+            "color": "#eeb978"
+          },
+          "118": {
+            "color": "#eeb978"
+          },
+          "119": {
+            "color": "#eeb978"
+          },
+          "120": {
+            "color": "#eeb978"
+          },
+          "121": {
+            "color": "#eeb978"
+          },
+          "122": {
+            "color": "#eeb978"
+          },
+          "123": {
+            "color": "#eeb978"
+          },
+          "124": {
+            "color": "#eeb978"
+          },
+          "801": {
+            "color": "#587aff"
+          },
+          "802": {
+            "color": "#587aff"
+          },
+          "803": {
+            "color": "#587aff"
+          },
+          "804": {
+            "color": "#587aff"
+          },
+          "805": {
+            "color": "#587aff"
+          },
+          "806": {
+            "color": "#587aff"
+          },
+          "807": {
+            "color": "#587aff"
+          },
+          "808": {
+            "color": "#587aff"
+          },
+          "809": {
+            "color": "#587aff"
+          },
+          "810": {
+            "color": "#587aff"
+          },
+          "811": {
+            "color": "#587aff"
+          },
+          "812": {
+            "color": "#587aff"
+          },
+          "813": {
+            "color": "#587aff"
+          },
+          "814": {
+            "color": "#587aff"
+          },
+          "815": {
+            "color": "#587aff"
+          },
+          "816": {
+            "color": "#587aff"
+          }
+        },
+        "textL": "浪潮",
+        "textC": "ECHO",
+        "textR": "共鳴",
+        "palette": 0,
+        "pattern": 0,
+        "beam": 38,
+        "wash": 64,
+        "speed": 16,
+        "width": 52,
+        "screenL": 1,
+        "screenR": 1,
+        "vj": 70,
+        "rate": 24,
+        "ink": 3,
+        "front": 87,
+        "foot": 25,
+        "sky": 42,
+        "crowd": 0,
+        "pixel": 34,
+        "rhythm": 4,
+        "fade": 20
+      }
+    },
+    {
+      "at": 57,
+      "slot": 9,
+      "name": "副歌雙色",
+      "look": {
+        "roof": 90,
+        "wing": 64,
+        "apron": 71,
+        "strip": 89,
+        "laser": 25,
+        "laserMode": 0,
+        "laserSpeed": 34,
+        "laserSpan": 68,
+        "laserColor": 15,
+        "smoke": 33,
+        "wind": 32,
+        "gobo": 0,
+        "spin": 0,
+        "opticTarget": 0,
+        "prism": 1,
+        "spread": 28,
+        "orbit": 22,
+        "bladeL": 0,
+        "bladeR": 0,
+        "bladeT": 0,
+        "bladeB": 0,
+        "bladeAngle": 0,
+        "fitL": 0,
+        "fitC": 0,
+        "fitR": 0,
+        "fxRate": 2,
+        "side": 89,
+        "profile": 40,
+        "back": 100,
+        "panel": 96,
+        "haze": 56,
+        "screenC": 7,
+        "mods": {
+          "101": {
+            "color": "#43b3ff"
+          },
+          "102": {
+            "color": "#ff7f50"
+          },
+          "103": {
+            "color": "#43b3ff"
+          },
+          "104": {
+            "color": "#ff7f50"
+          },
+          "105": {
+            "color": "#43b3ff"
+          },
+          "106": {
+            "color": "#ff7f50"
+          },
+          "107": {
+            "color": "#43b3ff"
+          },
+          "108": {
+            "color": "#ff7f50"
+          },
+          "109": {
+            "color": "#43b3ff"
+          },
+          "110": {
+            "color": "#ff7f50"
+          },
+          "111": {
+            "color": "#43b3ff"
+          },
+          "112": {
+            "color": "#ff7f50"
+          },
+          "501": {
+            "color": "#ff7f50"
+          },
+          "502": {
+            "color": "#ff7f50"
+          },
+          "503": {
+            "color": "#ff7f50"
+          },
+          "504": {
+            "color": "#ff7f50"
+          },
+          "505": {
+            "color": "#ff7f50"
+          },
+          "506": {
+            "color": "#ff7f50"
+          },
+          "507": {
+            "color": "#43b3ff"
+          },
+          "508": {
+            "color": "#43b3ff"
+          },
+          "509": {
+            "color": "#43b3ff"
+          },
+          "510": {
+            "color": "#43b3ff"
+          },
+          "511": {
+            "color": "#43b3ff"
+          },
+          "512": {
+            "color": "#43b3ff"
+          }
+        },
+        "textL": "浪潮",
+        "textC": "ECHO",
+        "textR": "共鳴",
+        "palette": 7,
+        "pattern": 11,
+        "beam": 98,
+        "wash": 78,
+        "speed": 68,
+        "width": 26,
+        "screenL": 3,
+        "screenR": 3,
+        "vj": 88,
+        "rate": 65,
+        "ink": 1,
+        "front": 92,
+        "foot": 100,
+        "sky": 90,
+        "crowd": 82,
+        "pixel": 100,
+        "rhythm": 2,
+        "fade": 3
+      }
+    },
+    {
+      "at": 82,
+      "slot": 3,
+      "name": "間奏",
+      "look": {
+        "roof": 0,
+        "wing": 50,
+        "apron": 62,
+        "strip": 42,
+        "laser": 0,
+        "laserMode": 0,
+        "laserSpeed": 34,
+        "laserSpan": 52,
+        "laserColor": 3,
+        "smoke": 45,
+        "wind": 32,
+        "gobo": 4,
+        "spin": 27,
+        "opticTarget": 0,
+        "prism": 0,
+        "spread": 40,
+        "orbit": 22,
+        "bladeL": 0,
+        "bladeR": 0,
+        "bladeT": 0,
+        "bladeB": 0,
+        "bladeAngle": 0,
+        "fitL": 0,
+        "fitC": 0,
+        "fitR": 0,
+        "fxRate": 2,
+        "side": 52,
+        "profile": 8,
+        "back": 56,
+        "panel": 32,
+        "haze": 56,
+        "screenC": 1,
+        "mods": {},
+        "textL": "浪潮",
+        "textC": "ECHO",
+        "textR": "共鳴",
+        "palette": 2,
+        "pattern": 5,
+        "beam": 65,
+        "wash": 48,
+        "speed": 25,
+        "width": 30,
+        "screenL": 3,
+        "screenR": 3,
+        "vj": 74,
+        "rate": 32,
+        "ink": 2,
+        "front": 34,
+        "foot": 78,
+        "sky": 58,
+        "crowd": 0,
+        "pixel": 89,
+        "rhythm": 6,
+        "fade": 8
+      }
+    },
+    {
+      "at": 98,
+      "slot": 7,
+      "name": "第二段主歌",
+      "look": {
+        "roof": 0,
+        "wing": 0,
+        "apron": 0,
+        "strip": 0,
+        "laser": 0,
+        "laserMode": 0,
+        "laserSpeed": 34,
+        "laserSpan": 52,
+        "laserColor": 3,
+        "smoke": 0,
+        "wind": 32,
+        "gobo": 5,
+        "spin": 14,
+        "opticTarget": 2,
+        "prism": 0,
+        "spread": 40,
+        "orbit": 22,
+        "bladeL": 22,
+        "bladeR": 22,
+        "bladeT": 0,
+        "bladeB": 0,
+        "bladeAngle": 0,
+        "fitL": 0,
+        "fitC": 0,
+        "fitR": 0,
+        "fxRate": 2,
+        "side": 3,
+        "profile": 97,
+        "back": 8,
+        "panel": 0,
+        "haze": 56,
+        "screenC": 7,
+        "mods": {
+          "901": {
+            "dim": 0
+          },
+          "902": {
+            "zoom": 11,
+            "color": "#ffd4a6"
+          },
+          "903": {
+            "dim": 0
+          },
+          "904": {
+            "dim": 0
+          },
+          "905": {
+            "zoom": 11,
+            "color": "#ffd4a6"
+          },
+          "906": {
+            "dim": 0
+          },
+          "907": {
+            "dim": 0
+          },
+          "908": {
+            "zoom": 11,
+            "color": "#ffd4a6"
+          },
+          "909": {
+            "dim": 0
+          },
+          "910": {
+            "dim": 0
+          },
+          "911": {
+            "zoom": 11,
+            "color": "#ffd4a6"
+          },
+          "912": {
+            "dim": 0
+          }
+        },
+        "textL": "浪潮",
+        "textC": "ECHO",
+        "textR": "共鳴",
+        "palette": 4,
+        "pattern": 3,
+        "beam": 0,
+        "wash": 24,
+        "speed": 14,
+        "width": 17,
+        "screenL": 0,
+        "screenR": 0,
+        "vj": 30,
+        "rate": 18,
+        "ink": 4,
+        "front": 40,
+        "foot": 25,
+        "sky": 0,
+        "crowd": 0,
+        "pixel": 10,
+        "rhythm": 0,
+        "fade": 18
+      }
+    },
+    {
+      "at": 123,
+      "slot": 8,
+      "name": "預副歌逆光",
+      "look": {
+        "roof": 10,
+        "wing": 0,
+        "apron": 0,
+        "strip": 26,
+        "laser": 0,
+        "laserMode": 0,
+        "laserSpeed": 34,
+        "laserSpan": 52,
+        "laserColor": 3,
+        "smoke": 20,
+        "wind": 32,
+        "gobo": 0,
+        "spin": 0,
+        "opticTarget": 0,
+        "prism": 0,
+        "spread": 40,
+        "orbit": 22,
+        "bladeL": 0,
+        "bladeR": 0,
+        "bladeT": 0,
+        "bladeB": 0,
+        "bladeAngle": 0,
+        "fitL": 0,
+        "fitC": 0,
+        "fitR": 0,
+        "fxRate": 2,
+        "side": 72,
+        "profile": 70,
+        "back": 88,
+        "panel": 18,
+        "haze": 56,
+        "screenC": 1,
+        "mods": {
+          "113": {
+            "color": "#eeb978"
+          },
+          "114": {
+            "color": "#eeb978"
+          },
+          "115": {
+            "color": "#eeb978"
+          },
+          "116": {
+            "color": "#eeb978"
+          },
+          "117": {
+            "color": "#eeb978"
+          },
+          "118": {
+            "color": "#eeb978"
+          },
+          "119": {
+            "color": "#eeb978"
+          },
+          "120": {
+            "color": "#eeb978"
+          },
+          "121": {
+            "color": "#eeb978"
+          },
+          "122": {
+            "color": "#eeb978"
+          },
+          "123": {
+            "color": "#eeb978"
+          },
+          "124": {
+            "color": "#eeb978"
+          },
+          "801": {
+            "color": "#587aff"
+          },
+          "802": {
+            "color": "#587aff"
+          },
+          "803": {
+            "color": "#587aff"
+          },
+          "804": {
+            "color": "#587aff"
+          },
+          "805": {
+            "color": "#587aff"
+          },
+          "806": {
+            "color": "#587aff"
+          },
+          "807": {
+            "color": "#587aff"
+          },
+          "808": {
+            "color": "#587aff"
+          },
+          "809": {
+            "color": "#587aff"
+          },
+          "810": {
+            "color": "#587aff"
+          },
+          "811": {
+            "color": "#587aff"
+          },
+          "812": {
+            "color": "#587aff"
+          },
+          "813": {
+            "color": "#587aff"
+          },
+          "814": {
+            "color": "#587aff"
+          },
+          "815": {
+            "color": "#587aff"
+          },
+          "816": {
+            "color": "#587aff"
+          }
+        },
+        "textL": "浪潮",
+        "textC": "ECHO",
+        "textR": "共鳴",
+        "palette": 0,
+        "pattern": 0,
+        "beam": 38,
+        "wash": 64,
+        "speed": 16,
+        "width": 52,
+        "screenL": 1,
+        "screenR": 1,
+        "vj": 70,
+        "rate": 24,
+        "ink": 3,
+        "front": 87,
+        "foot": 25,
+        "sky": 42,
+        "crowd": 0,
+        "pixel": 34,
+        "rhythm": 4,
+        "fade": 20
+      }
+    },
+    {
+      "at": 139,
+      "slot": 9,
+      "name": "副歌雙色",
+      "look": {
+        "roof": 90,
+        "wing": 64,
+        "apron": 71,
+        "strip": 89,
+        "laser": 25,
+        "laserMode": 0,
+        "laserSpeed": 34,
+        "laserSpan": 68,
+        "laserColor": 15,
+        "smoke": 33,
+        "wind": 32,
+        "gobo": 0,
+        "spin": 0,
+        "opticTarget": 0,
+        "prism": 1,
+        "spread": 28,
+        "orbit": 22,
+        "bladeL": 0,
+        "bladeR": 0,
+        "bladeT": 0,
+        "bladeB": 0,
+        "bladeAngle": 0,
+        "fitL": 0,
+        "fitC": 0,
+        "fitR": 0,
+        "fxRate": 2,
+        "side": 89,
+        "profile": 40,
+        "back": 100,
+        "panel": 96,
+        "haze": 56,
+        "screenC": 7,
+        "mods": {
+          "101": {
+            "color": "#43b3ff"
+          },
+          "102": {
+            "color": "#ff7f50"
+          },
+          "103": {
+            "color": "#43b3ff"
+          },
+          "104": {
+            "color": "#ff7f50"
+          },
+          "105": {
+            "color": "#43b3ff"
+          },
+          "106": {
+            "color": "#ff7f50"
+          },
+          "107": {
+            "color": "#43b3ff"
+          },
+          "108": {
+            "color": "#ff7f50"
+          },
+          "109": {
+            "color": "#43b3ff"
+          },
+          "110": {
+            "color": "#ff7f50"
+          },
+          "111": {
+            "color": "#43b3ff"
+          },
+          "112": {
+            "color": "#ff7f50"
+          },
+          "501": {
+            "color": "#ff7f50"
+          },
+          "502": {
+            "color": "#ff7f50"
+          },
+          "503": {
+            "color": "#ff7f50"
+          },
+          "504": {
+            "color": "#ff7f50"
+          },
+          "505": {
+            "color": "#ff7f50"
+          },
+          "506": {
+            "color": "#ff7f50"
+          },
+          "507": {
+            "color": "#43b3ff"
+          },
+          "508": {
+            "color": "#43b3ff"
+          },
+          "509": {
+            "color": "#43b3ff"
+          },
+          "510": {
+            "color": "#43b3ff"
+          },
+          "511": {
+            "color": "#43b3ff"
+          },
+          "512": {
+            "color": "#43b3ff"
+          }
+        },
+        "textL": "浪潮",
+        "textC": "ECHO",
+        "textR": "共鳴",
+        "palette": 7,
+        "pattern": 11,
+        "beam": 98,
+        "wash": 78,
+        "speed": 68,
+        "width": 26,
+        "screenL": 3,
+        "screenR": 3,
+        "vj": 88,
+        "rate": 65,
+        "ink": 1,
+        "front": 92,
+        "foot": 100,
+        "sky": 90,
+        "crowd": 82,
+        "pixel": 100,
+        "rhythm": 2,
+        "fade": 3
+      }
+    },
+    {
+      "at": 165,
+      "slot": 10,
+      "name": "吉他獨奏",
+      "look": {
+        "roof": 0,
+        "wing": 0,
+        "apron": 0,
+        "strip": 0,
+        "laser": 0,
+        "laserMode": 0,
+        "laserSpeed": 34,
+        "laserSpan": 52,
+        "laserColor": 3,
+        "smoke": 0,
+        "wind": 32,
+        "gobo": 5,
+        "spin": 14,
+        "opticTarget": 2,
+        "prism": 0,
+        "spread": 40,
+        "orbit": 22,
+        "bladeL": 22,
+        "bladeR": 22,
+        "bladeT": 0,
+        "bladeB": 0,
+        "bladeAngle": 0,
+        "fitL": 0,
+        "fitC": 0,
+        "fitR": 0,
+        "fxRate": 2,
+        "side": 14,
+        "profile": 90,
+        "back": 35,
+        "panel": 0,
+        "haze": 56,
+        "screenC": 3,
+        "mods": {
+          "901": {
+            "color": "#ffe3ad",
+            "zoom": 14
+          },
+          "902": {
+            "dim": 0
+          },
+          "903": {
+            "color": "#ffe3ad",
+            "zoom": 14
+          },
+          "904": {
+            "color": "#ffe3ad",
+            "zoom": 14
+          },
+          "905": {
+            "dim": 0
+          },
+          "906": {
+            "color": "#ffe3ad",
+            "zoom": 14
+          },
+          "907": {
+            "color": "#ffe3ad",
+            "zoom": 14
+          },
+          "908": {
+            "dim": 0
+          },
+          "909": {
+            "color": "#ffe3ad",
+            "zoom": 14
+          },
+          "910": {
+            "color": "#ffe3ad",
+            "zoom": 14
+          },
+          "911": {
+            "dim": 0
+          },
+          "912": {
+            "color": "#ffe3ad",
+            "zoom": 14
+          }
+        },
+        "textL": "浪潮",
+        "textC": "ECHO",
+        "textR": "共鳴",
+        "palette": 4,
+        "pattern": 3,
+        "beam": 16,
+        "wash": 35,
+        "speed": 14,
+        "width": 17,
+        "screenL": 0,
+        "screenR": 0,
+        "vj": 55,
+        "rate": 18,
+        "ink": 4,
+        "front": 95,
+        "foot": 25,
+        "sky": 0,
+        "crowd": 0,
+        "pixel": 68,
+        "rhythm": 0,
+        "fade": 9
+      }
+    },
+    {
+      "at": 187,
+      "slot": 9,
+      "name": "最後副歌",
+      "look": {
+        "roof": 90,
+        "wing": 64,
+        "apron": 71,
+        "strip": 89,
+        "laser": 25,
+        "laserMode": 0,
+        "laserSpeed": 34,
+        "laserSpan": 68,
+        "laserColor": 15,
+        "smoke": 33,
+        "wind": 32,
+        "gobo": 0,
+        "spin": 0,
+        "opticTarget": 0,
+        "prism": 1,
+        "spread": 28,
+        "orbit": 22,
+        "bladeL": 0,
+        "bladeR": 0,
+        "bladeT": 0,
+        "bladeB": 0,
+        "bladeAngle": 0,
+        "fitL": 0,
+        "fitC": 0,
+        "fitR": 0,
+        "fxRate": 2,
+        "side": 89,
+        "profile": 40,
+        "back": 100,
+        "panel": 96,
+        "haze": 56,
+        "screenC": 7,
+        "mods": {
+          "101": {
+            "color": "#43b3ff"
+          },
+          "102": {
+            "color": "#ff7f50"
+          },
+          "103": {
+            "color": "#43b3ff"
+          },
+          "104": {
+            "color": "#ff7f50"
+          },
+          "105": {
+            "color": "#43b3ff"
+          },
+          "106": {
+            "color": "#ff7f50"
+          },
+          "107": {
+            "color": "#43b3ff"
+          },
+          "108": {
+            "color": "#ff7f50"
+          },
+          "109": {
+            "color": "#43b3ff"
+          },
+          "110": {
+            "color": "#ff7f50"
+          },
+          "111": {
+            "color": "#43b3ff"
+          },
+          "112": {
+            "color": "#ff7f50"
+          },
+          "501": {
+            "color": "#ff7f50"
+          },
+          "502": {
+            "color": "#ff7f50"
+          },
+          "503": {
+            "color": "#ff7f50"
+          },
+          "504": {
+            "color": "#ff7f50"
+          },
+          "505": {
+            "color": "#ff7f50"
+          },
+          "506": {
+            "color": "#ff7f50"
+          },
+          "507": {
+            "color": "#43b3ff"
+          },
+          "508": {
+            "color": "#43b3ff"
+          },
+          "509": {
+            "color": "#43b3ff"
+          },
+          "510": {
+            "color": "#43b3ff"
+          },
+          "511": {
+            "color": "#43b3ff"
+          },
+          "512": {
+            "color": "#43b3ff"
+          }
+        },
+        "textL": "浪潮",
+        "textC": "ECHO",
+        "textR": "共鳴",
+        "palette": 7,
+        "pattern": 11,
+        "beam": 98,
+        "wash": 78,
+        "speed": 68,
+        "width": 26,
+        "screenL": 3,
+        "screenR": 3,
+        "vj": 88,
+        "rate": 65,
+        "ink": 1,
+        "front": 92,
+        "foot": 100,
+        "sky": 90,
+        "crowd": 82,
+        "pixel": 100,
+        "rhythm": 2,
+        "fade": 3
+      }
+    },
+    {
+      "at": 214,
+      "slot": 11,
+      "name": "謝幕留字",
+      "look": {
+        "roof": 100,
+        "wing": 68,
+        "apron": 66,
+        "strip": 86,
+        "laser": 0,
+        "laserMode": 0,
+        "laserSpeed": 34,
+        "laserSpan": 52,
+        "laserColor": 3,
+        "smoke": 0,
+        "wind": 32,
+        "gobo": 0,
+        "spin": 0,
+        "opticTarget": 0,
+        "prism": 0,
+        "spread": 40,
+        "orbit": 22,
+        "bladeL": 0,
+        "bladeR": 0,
+        "bladeT": 0,
+        "bladeB": 0,
+        "bladeAngle": 0,
+        "fitL": 0,
+        "fitC": 0,
+        "fitR": 0,
+        "fxRate": 2,
+        "side": 84,
+        "profile": 82,
+        "back": 90,
+        "panel": 76,
+        "haze": 56,
+        "screenC": 8,
+        "mods": {},
+        "textL": "謝謝",
+        "textC": "TIDE",
+        "textR": "再見",
+        "palette": 4,
+        "pattern": 6,
+        "beam": 85,
+        "wash": 80,
+        "speed": 32,
+        "width": 30,
+        "screenL": 8,
+        "screenR": 8,
+        "vj": 87,
+        "rate": 40,
+        "ink": 0,
+        "front": 100,
+        "foot": 95,
+        "sky": 69,
+        "crowd": 80,
+        "pixel": 100,
+        "rhythm": 8,
+        "fade": 31
+      }
+    }
+  ],
+  "bpm": 112,
+  "sets": [
+    {
+      "name": "左翼天空",
+      "ids": [
+        501,
+        502,
+        503,
+        504,
+        505,
+        506
+      ]
+    },
+    {
+      "name": "右翼天空",
+      "ids": [
+        507,
+        508,
+        509,
+        510,
+        511,
+        512
+      ]
+    },
+    {
+      "name": "兩側塔架",
+      "ids": [
+        801,
+        802,
+        803,
+        804,
+        805,
+        806,
+        807,
+        808,
+        809,
+        810,
+        811,
+        812,
+        813,
+        814,
+        815,
+        816
+      ]
+    },
+    {
+      "name": "主唱定點",
+      "ids": [
+        902,
+        905,
+        908,
+        911
+      ]
+    },
+    {
+      "name": "吉他定點",
+      "ids": [
+        901,
+        903,
+        904,
+        906,
+        907,
+        909,
+        910,
+        912
+      ]
+    },
+    {
+      "name": "前排奇數",
+      "ids": [
+        101,
+        103,
+        105,
+        107,
+        109,
+        111
+      ]
+    },
+    {
+      "name": "前排偶數",
+      "ids": [
+        102,
+        104,
+        106,
+        108,
+        110,
+        112
+      ]
+    },
+    {
+      "name": "後排光束",
+      "ids": [
+        113,
+        114,
+        115,
+        116,
+        117,
+        118,
+        119,
+        120,
+        121,
+        122,
+        123,
+        124
+      ]
+    },
+    {
+      "name": "台口輪廓",
+      "ids": [
+        401,
+        402,
+        403,
+        404,
+        405,
+        406,
+        407,
+        408,
+        409,
+        410,
+        411,
+        412,
+        701,
+        702,
+        703,
+        704,
+        705,
+        706,
+        707,
+        708,
+        709,
+        710,
+        711,
+        712,
+        713,
+        714,
+        715,
+        716
+      ]
+    }
+  ],
+  "title": "TIDE FESTIVAL"
+}

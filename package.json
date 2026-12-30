@@ -1,0 +1,26 @@
+{
+  "name": "echo-stage",
+  "version": "0.1.0",
+  "description": "Concert lighting design, 3D stage visualization and live tablet control in the browser",
+  "license": "MIT",
+  "repository": "github:york0610/echo-stage",
+  "engines": {"node": ">=24"},
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "node server.js",
+    "test": "node --test tests/*.test.js",
+    "test:languages": "node tests/languages.js"
+  },
+  "dependencies": {
+    "interactjs": "1.10.29",
+    "qrcode-generator": "2.0.4",
+    "raf-schd": "4.0.3",
+    "reconnecting-websocket": "4.4.0",
+    "three": "0.183.2",
+    "ws": "^8.18.3"
+  },
+  "devDependencies": {
+    "playwright-core": "1.66.1"
+  }
+}

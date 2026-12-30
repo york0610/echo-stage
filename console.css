@@ -1,0 +1,347 @@
+/* Shared stage desk. The level lane, active mode and input focus use the same
+   markings across editing, multitrack playback and live control. */
+:root{--desk:#0c1016;--bg:#151b24;--raised:#202938;--line:#303b4c;--border:#354054;--sub:#abb9ca;--dim:#a2b2c7;--aqua:#73ede1;--cue:#ffc47e;--mint:var(--cue);--led:#81ede2;--vu:#6acbc4;--cap:#e4f2f6;--off:#0c1118;--rack:#171e29;--wave:#63d5c9}
+body,body.live{background:var(--desk);color:#eef3fa;font:14px/1.4 "Segoe UI","Microsoft JhengHei",sans-serif}
+body.live{--beat:var(--aqua);--deckSurface:var(--rack);--lamp:var(--cue)}
+header{padding-inline:14px;background:#111721;gap:7px}
+header strong{color:white;gap:6px;font-size:19px;font-weight:900;letter-spacing:1.2px}
+header strong span{color:var(--aqua);font:700 12px var(--mono);letter-spacing:2px}
+header strong i{background:linear-gradient(90deg,var(--aqua) 0 21%,transparent 21% 36%,var(--aqua) 36% 60%,transparent 60% 75%,var(--aqua) 75%);clip-path:polygon(0 45%,34% 45%,34% 0,68% 0,68% 25%,100% 25%,100% 100%,0 100%);width:20px;height:21px;transform:skew(-12deg)}
+header button,header select,body:not(.live) #panel button,body:not(.live) #panel select,dialog button{background-color:#202836;border-color:#354253;font-weight:600;letter-spacing:.02em}
+header :is(button,select),button,select{border-radius:6px}
+#modes{height:44px;background:#090f17;border-color:#263140;margin:0 8px}
+#modes button{font-size:14px;min-height:36px}
+#modes button[aria-pressed=true]{color:#c2fff7;background:#21453f;box-shadow:inset 0 0 0 1px #3a786f}
+#link{color:#98c3bd;letter-spacing:.015em}
+.remote #link{cursor:pointer}
+#link.offline{color:#ffb0ae;display:inline!important;font-weight:650}
+#rtt{font:12px var(--mono);color:#9cacc3;white-space:nowrap}
+#rtt:empty{display:none}
+#rtt.slow{color:var(--cue)}
+#language{font-weight:700;color:var(--aqua);min-width:43px;padding-inline:7px}
+html:lang(en) #cutWorkspace .cutAsset span{white-space:normal;line-height:1.2;overflow-wrap:anywhere}
+html:lang(en) body.live #padGrid .hitPad span{letter-spacing:.01em}
+@media(min-width:761px) and (max-width:960px){
+ html:lang(en) body.live #padGrid .hitPad{gap:4px;padding-inline:3px}
+ html:lang(en) body.live #padGrid .hitPad span{font-size:13px}
+ html:lang(en) body.live #padGrid .hitPad svg{width:27px}
+}
+html:lang(en) .cutRail.armed:empty:before{content:"＋ Drop a look here"}
+html:lang(en) #panel .program button{padding-inline:5px}
+html:lang(en) #panel #groups button{font-size:13px}
+html:lang(en) #panel .assistStrip #musicInfo{min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+@media(max-width:1080px){
+ html:lang(en) #panel #groups button{font-size:12px;padding-inline:2px}
+ html:lang(en) #panel .program :is(.unitActions,.selectBar,.rackTitle) button{font-size:12px;padding-inline:4px}
+ html:lang(en) #panel #sliders label{font-size:12px}
+ header #language{padding-inline:4px;min-width:36px}
+}
+@media(min-width:761px) and (max-width:940px){
+ header strong{display:none}
+ header #modes svg{display:none}
+ html:lang(en) #panel #groups button{font-size:11px;line-height:1.1;white-space:normal}
+ html:lang(en) #panel .program :is(.unitActions,.selectBar,.rackTitle) button{font-size:11px;padding-inline:2px}
+}
+.overlay #releaseLive{white-space:nowrap;color:#ffdda9;border-color:#be8549;background:#422918f2;font-weight:700}
+#panel button,#panel input{touch-action:manipulation}
+#panel input[type=range],#panel .hitPad,#panel .syncKeys button,#panel #liveMaster{touch-action:none}
+body #panel #play,body #panel #record,body #panel .primary,body #panel #saveCut,body #panel #monitorAudio[aria-pressed=true]{background:var(--aqua);color:#0a2526;border-color:#86f1e4}
+body #panel #black{background:#321e28;border-color:#944254;color:#ff9aaa;font-weight:700}
+body #panel #black.active{background:#ff849a;color:#260914}
+body #panel #auto.active,body #panel #still.active,body #panel #assistToggle[aria-pressed=true]{background:#1d393a;color:var(--aqua);border-color:#336863}
+body #panel #sceneFade{background:#302a23;color:var(--cue);border-color:#755033}
+body #panel #sceneFade.cut{background:#40212d;color:#ffbdcb;border-color:#b64a6e}
+body #panel #punkRun{background:#36212f;color:#ffb0c6;border-color:#714256}
+body #panel #punkRun.running{background:#ff96aa;color:#20101a}
+body #panel #tone.locked{color:var(--aqua);border-color:#47827a}
+body #panel #go{background:#b5eadb;color:#112928;border-color:#b5eadb}
+body #panel #banks button.active{color:#052327;background:var(--aqua);border-color:var(--aqua)}
+body #panel #scenes b{color:color-mix(in srgb,var(--c) 58%,#fff)}
+body #panel .transport{background:#131b25;gap:9px;min-width:0;padding:5px 10px;border:1px solid #27323f;border-radius:8px;margin:0}
+body #panel .transport :is(button,select){min-height:36px;font-size:14px;padding:0 12px}
+body #panel #time{color:var(--aqua);font:700 17px var(--mono)}
+body #panel #end{font:14px var(--mono);color:#a9b9cc}
+body #panel #seek{accent-color:var(--aqua)}
+#panel .scrubber{display:flex;position:relative;isolation:isolate;align-items:center;min-width:30px;flex:1;height:36px}
+#panel .scrubber.hasWave{background:#0b1119;border-radius:5px;overflow:hidden}
+#panel .hasWave #musicStrip{display:block;position:absolute;inset:8% 0;width:100%;height:84%}
+#panel .hasWave:before,#panel .hasWave:after{content:"";position:absolute;inset-block:0;left:0;width:var(--played);background:#173d3c;pointer-events:none}
+#panel .hasWave:after{background:var(--cue);width:2px;left:min(var(--played),calc(100% - 2px))}
+#panel .hasWave #seek{opacity:0;height:100%;width:100%;margin:0;position:relative;appearance:none}
+#panel .hasWave:focus-within{outline:2px solid var(--aqua)}
+#panel .hasWave #seek::-webkit-slider-thumb{appearance:none;width:2px;height:100%}
+body #panel nav{padding:5px 0;gap:5px;background:var(--desk);margin:0;border-bottom:1px solid var(--line);min-width:0}
+body #panel nav button{font-size:14px;height:38px;min-height:38px;white-space:nowrap;padding-inline:13px}
+body #panel nav [data-tab]{background:transparent;color:#b4c1d1;border:1px solid transparent}
+body #panel nav [data-tab].active{color:var(--aqua);background:#1a3236;border-color:#346260;box-shadow:inset 0 -2px var(--aqua)}
+body #panel nav [data-tab=patch]:before{content:"";display:inline-block;width:12px;height:12px;vertical-align:-1px;margin-right:6px;background:radial-gradient(circle,currentColor 1.6px,transparent 2px) 0 0/6px 6px}
+#panel h3,#cutWorkspace h2{color:#dfebf6;letter-spacing:.03em;font-size:15px;margin:0}
+body #panel :is(.choices,#patterns,#rhythms,.rates,#multipliers) button.active,body #panel button[data-tab].active,body #panel :is(.bankTools,.rackTitle) button[aria-pressed=true],body #panel #groups button.active{background:#234542;border-color:#498980;color:#a9fff2}
+#panel .rackTitle,.bankTools,.mixerHead{display:flex;align-items:center;gap:6px}
+#panel .rackTitle h3{margin-right:auto}
+body #panel .rackTitle button,#panel .bankTools button,#panel .mixerHead button{min-height:34px;font-size:13px;padding-inline:10px}
+#panel .bankTools{display:grid;grid-template-columns:repeat(4,1fr)}
+#panel .mixerHead{min-height:38px}
+body #panel #programShortcut{color:var(--aqua);border-color:#356861;background:#182c31}
+body #panel .lighttop>div,body #panel #fx{min-width:0}
+#lights .lighttop{display:contents}
+#lights .lighttop>div,#lights #fx{display:none}
+#lights[data-current=color] .lighttop>div:nth-child(2),#lights[data-current=motion] .lighttop>div:first-child,#lights[data-current=tempo] .lighttop>div:nth-child(3),#lights[data-current=beat] #fx{display:block}
+#lights .lighttop>div,#lights #fx{background:var(--rack);border:1px solid #2a3545;border-radius:9px;padding:12px;margin:0}
+#panel #lights .lighttop>div h3,#panel #lights #fx h3{margin:0 0 10px}
+#panel #lights #palettes{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:6px;max-width:none}
+body #panel #lights #palettes button{width:100%;height:100%;min-height:32px;padding:2px;border-radius:5px;background-clip:content-box!important}
+body #panel #lights #palettes button.active{border:2px solid #fff}
+#panel #lights #patterns,#panel #lights #rhythms{display:grid;grid-template-columns:repeat(3,1fr);gap:5px;max-width:none}
+#panel #patterns button,#panel #rhythms button{font-size:13px;min-height:38px;padding-inline:2px}
+#panel #tap{color:var(--cue)}
+#panel #multipliers{margin-top:8px}
+#panel #sliders{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:6px;margin:0}
+body #panel #sliders label,#panel .pair label,#panel #params label{padding:7px 10px 3px;color:#cfdeea;border:1px solid #2a3545;background:var(--rack);font-size:14px;border-radius:7px}
+body #panel #sliders label:first-child{background:#173237;border-color:#356c6b;color:var(--aqua)}
+#panel label b[role=button]{color:var(--cue);font:600 14px var(--mono);cursor:pointer;min-width:42px;text-align:right}
+body #panel #sliders label b{color:#afefe7}
+#panel #sliders input{height:30px;appearance:none;background:transparent}
+#panel #sliders input::-webkit-slider-runnable-track{background:linear-gradient(to right,var(--vu) var(--pos),#090f17 var(--pos));height:6px;border-radius:2px}
+#panel #sliders input::-webkit-slider-thumb{appearance:none;background:#dae8f5;box-shadow:0 1px 2px #080d15;border-radius:3px;width:11px;height:20px;margin-top:-7px}
+#panel #sliders label:first-child input{--vu:var(--cue)}
+#panel .pair input,#panel #params input,#panel #unitLevel{accent-color:var(--aqua)}
+body #panel section:is(#optical,#dynamics,#timeline,#vj) :is(.toolbar,.designBar){margin:0 0 9px}
+#panel .fxGrid>div,#panel .designGrid>div,#panel .monitor{border-color:var(--border);background:var(--rack);border-radius:8px}
+#panel .fxGrid h3,#panel #vj h3{margin:8px 0}
+#panel #track,#panel .monitor canvas{background-color:#0a1018}
+#panel :is(#clips,#pictures) button.active{border-color:var(--aqua);color:var(--aqua);background:#1a3538}
+#panel #list>div{border-color:var(--line)}
+@media(min-width:761px){
+ body:not(.cutting,.live) main{--preview:clamp(266px,32dvh,430px);display:grid;padding:7px 12px 10px;gap:6px 12px;grid-template-columns:minmax(0,1.4fr) minmax(510px,1fr);grid-template-rows:48px 36px 36px 73px calc(var(--preview) - 163px) 48px minmax(0,1fr);height:calc(100dvh - 54px);min-height:695px;max-width:2000px;margin:auto}
+ body:not(.live,.cutting) #panel{display:contents}
+ body:not(.live,.cutting) #panel *{scroll-margin-top:0!important}
+ body:not(.live,.cutting,.remote,.focus) main #view{grid-area:2/1/6/2;position:relative;height:100%;border-radius:8px;overflow:hidden;min-width:0}
+ body:not(.live,.cutting) #panel .transport{grid-area:1/1/2/-1;padding:5px 8px}
+ body:not(.live,.cutting) #panel :is(.assistStrip,.sceneBar,.cuebar,#scenes,nav){margin:0;padding:0;min-width:0;gap:6px}
+ body:not(.live,.cutting) #panel :is(.assistStrip,.sceneBar,.cuebar) :is(button,select){font-size:13px;white-space:nowrap;height:35px;min-height:35px;padding-inline:8px}
+ body:not(.live,.cutting) #panel .assistStrip{grid-area:2/2;flex-wrap:nowrap;border:none}
+ body:not(.live,.cutting) #panel #suggestion{min-width:80px;overflow:hidden;text-overflow:ellipsis}
+ body:not(.live,.cutting) #panel #musicInfo{min-width:0;overflow:hidden;white-space:nowrap;text-overflow:ellipsis;font-size:12px}
+ body:not(.live,.cutting) #panel .sceneBar{grid-area:3/2;flex-wrap:nowrap}
+ body:not(.live,.cutting) #panel .cuebar{grid-area:4/2;display:grid;grid-template-columns:auto auto minmax(0,1fr);grid-template-rows:34px 34px}
+ body:not(.live,.cutting) #panel .cuebar :is(#next,.grow){display:none}
+ body:not(.live,.cutting) #panel #now{font-size:14px;margin:0;min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;color:#d9e4f2}
+ body:not(.live,.cutting) #panel #banks{display:flex;grid-column:1/-1;margin:0;gap:5px;flex-wrap:nowrap}
+ body:not(.live,.cutting) #panel #banks button{flex:1 0 auto;height:33px;min-height:33px;padding:0 7px}
+ body:not(.live,.cutting) #panel #scenes{grid-area:5/2;grid-template-columns:repeat(3,minmax(0,1fr));grid-template-rows:repeat(2,minmax(0,1fr))}
+ body:not(.live,.cutting) #panel #scenes button{height:100%;min-height:0;justify-content:flex-start;padding:0 9px;gap:7px;font-size:15px;overflow:hidden}
+ body:not(.live,.cutting) #panel #scenes span{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+ body:not(.live,.cutting) #panel #scenes .sceneGraph{display:block;width:30px;color:var(--c);order:3;margin-left:auto}
+ #scenes .sceneGraph svg{display:block;width:100%}
+ body:not(.live,.cutting) #panel nav{grid-area:6/1/7/-1;flex-wrap:nowrap}
+ body:not(.live,.cutting) #panel>section{grid-area:7/1/8/-1;min-height:0;overflow:auto;padding:2px 2px 6px;overscroll-behavior:contain}
+ body #panel #lights{display:grid;grid-template-columns:minmax(0,2.45fr) minmax(292px,1fr);grid-template-rows:38px minmax(0,1fr);gap:6px 12px}
+ #lights #sliders{grid-area:2/1;grid-template-rows:repeat(5,minmax(58px,1fr))}
+ #lights .lighttop>div,#lights #fx{grid-area:2/2;overflow:auto;max-width:none}
+ #lights #palettes{grid-template-rows:repeat(6,minmax(32px,1fr));height:calc(100% - 32px)}
+ body.remote:not(.cutting,.live) main{min-height:603px;grid-template-columns:1fr;grid-template-rows:48px 38px 38px 40px 50px 46px minmax(0,1fr);padding:5px 10px}
+ body.remote:not(.cutting,.live) #panel :is(.cuebar,#scenes,nav){grid-column:1/-1}
+ body.remote:not(.cutting,.live) #panel :is(.assistStrip,.sceneBar){grid-column:1/-1}
+ body.remote:not(.cutting,.live) #panel .cuebar{display:flex;flex-wrap:nowrap}
+ body.remote:not(.cutting,.live) #panel #banks{margin-left:auto}
+ body.remote:not(.cutting,.live) #panel #scenes{grid-template-columns:repeat(6,minmax(0,1fr));grid-template-rows:100%}
+ body.remote:not(.cutting,.live) #panel #scenes button{font-size:14px;padding-inline:6px;gap:5px}
+ body.remote:not(.cutting,.live) #panel #scenes .sceneGraph{width:22px}
+}
+@media(min-width:761px) and (max-width:1070px){
+ body:not(.live,.cutting) #panel nav button{padding:0 7px;font-size:13px}
+ body:not(.live,.cutting) #panel nav{gap:3px}
+ body:not(.live,.cutting) #panel #banks button{padding-inline:5px;min-width:28px}
+ body #panel #sliders label{font-size:13px;padding-inline:6px}
+ body.remote:not(.cutting,.live) #panel #scenes .sceneGraph{display:none}
+ body #panel #lights{grid-template-columns:minmax(0,2fr) minmax(258px,1fr)}
+ body #panel #sliders{gap:5px}
+}
+@media(max-width:760px){
+ #panel .bankTools{margin:8px 0}
+ #panel .mixerHead{margin:10px 0}
+ body #panel #sliders{grid-template-columns:repeat(2,minmax(0,1fr));margin-top:8px}
+ #panel .scrubber{min-width:65px}
+ body #panel .transport{flex-wrap:wrap;padding:5px;gap:5px}
+ body #panel .transport button{padding-inline:7px}
+ body #panel nav{flex-wrap:wrap}
+ #rtt{display:none}
+}
+/* The ID tiles show emitted level, independent from the selected fader. */
+body #panel .program{display:grid;grid-template-columns:minmax(186px,.82fr) minmax(350px,2.1fr) minmax(340px,1.38fr);gap:9px;height:100%}
+body #panel .program>div{padding:10px;min-width:0;overflow:auto;border:1px solid #2a384a;background:var(--rack);border-radius:9px;scrollbar-width:thin}
+#panel .fixtureList,#panel .fixtureMap,#panel .fixtureInspector{display:flex;flex-direction:column;gap:8px}
+#panel .fixtureList .rackTitle{justify-content:space-between}
+#panel #groups{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:5px;margin:0;flex:1}
+body #panel #groups button{min-height:33px;padding:0 2px;font-size:13px;white-space:nowrap}
+#panel #sets:empty{display:none}
+#panel #sets{flex-wrap:wrap;margin:0}
+#panel #sets button{min-height:36px}
+#panel #selectedCount{font-weight:500;font-size:13px;color:var(--aqua);white-space:nowrap}
+#panel .fixtureMap .rackTitle h3{margin-right:3px}
+#panel .selectBar{display:grid;grid-template-columns:1fr 1fr 1fr 1.4fr 1.4fr;gap:5px}
+body #panel .selectBar button{padding:0 2px;font-size:13px;min-height:34px}
+#panel #ids{display:grid;grid-template-columns:repeat(var(--cols),minmax(0,1fr));grid-template-rows:repeat(var(--rows),minmax(44px,1fr));gap:6px;margin:0;flex:1}
+body #panel #ids button{background:#111823;border:1px solid #334154;position:relative;display:flex;flex-direction:column;justify-content:center;align-items:center;gap:2px;min-height:44px;border-radius:6px;overflow:hidden;padding:1px 0 5px;font:700 16px/1.1 var(--mono);color:#ebf2f8}
+body #panel #ids button small{font:500 12px/1.1 var(--mono);color:var(--dim)}
+body #panel #ids .active{background:#1d3c41;color:#a8ffef;border-color:var(--aqua);box-shadow:inset 0 0 0 1px var(--aqua)}
+body #panel #ids button i{position:absolute;inset:auto 5px 4px;height:3px;background:var(--gel);transform-origin:left;transform:scaleX(0)}
+body #panel #ids .modified:before{content:"";position:absolute;top:5px;right:5px;left:auto;width:6px;height:6px;box-shadow:none;background:var(--cue);border-radius:50%}
+body #panel #ids .sequenced:before{border-radius:1px;transform:rotate(45deg);background:#c496ff}
+#panel #picked{flex:1;color:#c4d4df;font:13px var(--mono);overflow:hidden;white-space:nowrap;text-overflow:ellipsis}
+#panel #info{margin:0;color:var(--dim);font-size:12px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;min-height:18px}
+#panel #prevLamp,#panel #nextLamp{min-width:40px;font:24px/1 var(--mono)}
+#panel .fixtureInspector .rackTitle h3{white-space:nowrap;margin-right:0}
+#panel #levelMode{color:var(--dim);font-size:12px}
+#unitRead{font:700 25px/1.25 var(--mono);color:var(--cue);cursor:pointer;min-width:65px;text-align:right}
+#panel .unitStrip{display:grid;grid-template-columns:40px minmax(0,1fr) 40px;gap:10px}
+body #panel .unitStrip button{padding:0;min-height:39px;font-size:22px}
+#unitLevel{width:100%;margin:0;height:40px}
+#panel .unitActions{display:grid;grid-template-columns:repeat(4,minmax(0,1fr)) 1.65fr;gap:4px}
+body #panel .unitActions button{min-height:36px;font-size:13px;padding:0 2px;white-space:nowrap}
+body #panel #followGroup,body #panel #seqBtn{background:#193a3c;color:#91f6e5;border-color:#306d68}
+#panel #programOnly{display:grid;gap:7px;border-top:1px solid var(--line);padding-top:8px}
+#programOnly .rackTitle button{flex:1}
+#panel #params{margin:0;grid-template-columns:repeat(2,minmax(0,1fr));gap:5px}
+body #panel #params label{padding:6px 8px 2px;background:#101721;font-size:13px;white-space:nowrap}
+body #panel #params label input{height:28px}
+#panel .gels{display:grid;grid-template-columns:52px 1fr 1fr}
+#panel .gels button{padding:0;min-height:36px;font-size:13px}
+#panel #gel{width:100%;height:36px;margin:0}
+#panel #takeoverOnly{display:none}
+body.live #panel #livePatch{display:flex;align-items:center;color:var(--aqua);border:1px solid #386461}
+body.live #panel #livePatch:is(.engaged,[aria-pressed=true]){background:#3a3125;color:var(--cue);border-color:#996942}
+body.live.takeover #panel>section#patch{display:block!important;min-height:0}
+body.takeover #panel #livePanel,body.takeover #panel #programOnly,body.takeover #panel #groupSave{display:none}
+body.takeover #panel #takeoverOnly{display:block}
+#overridden{font:15px var(--mono);line-height:1.6;color:var(--cue);margin-bottom:8px;max-height:84px;overflow:auto}
+#panel #takeoverOnly p{font-size:13px;margin:4px 0}
+body #panel #clearLevels{color:#ffb5c2;border-color:#875767;background:#301f2b;width:100%}
+body.live:not(.takeover) #panel #livePanel{gap:10px}
+body.live #panel #padGrid .hitPad{border-radius:7px}
+body.live #panel .transport{padding:0;background:none;border:none}
+body.live #panel .transport button{height:100%}
+body.live #panel #livePanel .padSection,body.live #panel #livePanel .beatSection{border:1px solid #304050;border-radius:8px}
+body.live #panel #padGrid .hitPad:nth-child(n+5){background:color-mix(in srgb,var(--gel) 6%,#151d2a)}
+body.live #panel #padGrid .hitPad:is(.contact,[aria-pressed=true]:not(.cycling),.cycling.lit){background:var(--gel);color:#071820}
+body.live #panel #padGrid .hitPad:not([aria-pressed=true]) kbd{color:color-mix(in srgb,var(--gel) 54%,#a2b0c6)}
+body.live #panel #padGrid .hitPad:after{height:38%;top:31%;width:3px}
+body.live #panel #livePanel #meter i.beat{box-shadow:0 0 0 1px #a6fff1 inset}
+body.cutting #cutWorkspace .cutPanel{background:var(--rack)}
+body.cutting #cutWorkspace .cutAsset{justify-content:flex-start;gap:9px;padding-inline:8px;border-left:3px solid var(--swatch,#455066);border-radius:6px}
+body.cutting .cutHeading h2{font-size:16px;color:#e2eaf6}
+body.cutting #panel .transport{border-radius:0;padding:5px 12px}
+body.cutting #cutToolbar{background:#161e2b}
+body.cutting #cutWorkspace #cutShelf{gap:7px}
+@media(hover:hover){
+ body #panel button:not(:disabled):hover,header button:not(:disabled):hover{border-color:#708ca7;filter:brightness(1.1)}
+}
+@media(max-width:1130px) and (min-width:761px){
+ body #panel .program{grid-template-columns:minmax(148px,.85fr) minmax(308px,2fr) minmax(280px,1.45fr);gap:6px}
+ body #panel .program>div{padding:7px;gap:6px}
+ body #panel #groups button{font-size:12px}
+ #panel #params label b[role=button]{font-size:12px;min-width:0}
+ body #panel #params label{padding-inline:5px;font-size:12px}
+ body #panel .rackTitle button,body #panel .selectBar button{padding-inline:4px;font-size:12px}
+ body #panel #ids button{font-size:14px}
+ #panel #ids{gap:4px}
+ body #panel #ids button small{font-size:11px}
+ body #panel #ids .modified:before{width:4px;height:4px;right:3px;top:3px}
+ #panel #levelMode{font-size:11px}
+ #unitRead{font-size:21px}
+ body.live #panel .assistStrip button{font-size:13px;padding-inline:8px}
+ body.live #panel #musicInfo{min-width:0;overflow:hidden;white-space:nowrap;text-overflow:ellipsis}
+}
+@media(max-width:960px) and (min-width:761px){
+ .remote #link{display:inline;font-size:11px;margin:0}
+ .remote #rtt{font-size:11px}
+ body #panel .program{grid-template-columns:142px minmax(285px,1fr) minmax(268px, .9fr)}
+ body #panel #groups button{font-size:12px}
+ body #panel #scenes button{font-size:13px}
+ body #panel #params label{font-size:12px}
+ body #panel .unitActions button{font-size:12px}
+ body #panel #picked{font-size:12px}
+ body #panel #info{font-size:11px}
+ body #panel #levelName{font-size:14px}
+}
+@media(max-width:760px){
+ body #panel .program{display:flex;flex-direction:column;height:auto;gap:7px}
+ body #panel #groups{display:flex;flex-wrap:nowrap;overflow:auto}
+ body #panel #groups button{flex-shrink:0;padding-inline:12px}
+ body #panel #ids button{font-size:14px}
+ body #panel .selectBar button{font-size:12px}
+ body #panel .rackTitle button{padding-inline:6px}
+ body #panel .program>div{padding:7px}
+ body #panel #ids{gap:4px}
+ #panel #ids .modified:before{height:4px;width:4px;top:2px;right:2px}
+ #panel #ids button small{font-size:10px}
+ body #panel nav button{font-size:13px;padding-inline:8px}
+ body.remote #link.offline{order:4;flex:100%;text-align:center}
+ body.live #panel .assistStrip button{padding-inline:8px}
+ body #panel #scenes button{white-space:nowrap;overflow:hidden}
+ body #panel #scenes span{overflow:hidden;text-overflow:ellipsis}
+}
+body #panel .sceneBar label{white-space:nowrap}
+body #panel #goMotion{width:auto;margin:0}
+body:not(.live,.cutting) #panel #punkRun{min-width:110px}
+body:not(.live,.cutting) #panel #tone i{width:18px}
+body:not(.live,.cutting) #panel #tone{gap:5px}
+body:not(.live,.cutting) #panel #tone span{overflow:hidden;text-overflow:ellipsis}
+body:not(.live,.cutting) #panel #tone{min-width:0}
+body:not(.live,.cutting) #panel .sceneBar{container-type:inline-size}
+@container (max-width:530px){
+ body:not(.live,.cutting) #panel .sceneBar .grow{display:none}
+ body:not(.live,.cutting) #panel .sceneBar #sceneFade{width:101px}
+ body:not(.live,.cutting) #panel .sceneBar #punkLength{width:92px}
+ body:not(.live,.cutting) #panel .sceneBar #tone{flex:1;justify-content:center;font-size:12px;padding-inline:4px}
+}
+@container (max-width:465px){
+ body:not(.live,.cutting) #panel .sceneBar #sceneFade{width:96px}
+ body:not(.live,.cutting) #panel .sceneBar #punkLength{width:86px}
+}
+#panel #sliders label input{touch-action:none}
+@media(min-width:761px) and (max-width:1090px){
+  body:not(.remote,.live,.cutting) main{grid-template-columns:minmax(0,1fr) 495px}
+}
+/* A temporary fader bank occupies exactly the pad bay, even as its label changes. */
+body.live.takeover #panel>section#patch{grid-row:3;grid-column:1;order:-1}
+body.live #panel #patch .program{gap:8px}
+body #panel #groups{row-gap:4px}
+#takeoverOnly .liveFader{margin-top:9px}
+@media(min-width:761px) and (max-height:800px){
+ body.remote:not(.live,.cutting) main{grid-template-columns:minmax(0,1fr) 494px;grid-template-rows:48px 38px 0 38px 48px 44px minmax(0,1fr);gap:5px 9px;min-height:0}
+ body.remote:not(.live,.cutting) #panel .assistStrip{grid-area:2/1}
+ body.remote:not(.live,.cutting) #panel .sceneBar{grid-area:2/2}
+ body.remote:not(.live,.cutting) #panel .assistStrip:has(#suggestion:not([hidden])) #musicInfo{display:none}
+ body.remote:not(.live,.cutting) #panel #suggestion{min-width:54px}
+}
+@media(min-width:761px) and (max-width:935px) and (max-height:800px){
+ body.remote:not(.live,.cutting) main{grid-template-columns:minmax(0,1fr) 449px}
+ body.remote:not(.live,.cutting) #panel :is(.assistStrip,.sceneBar) :is(button,select){font-size:12px;padding-inline:5px;min-width:0}
+ body.remote:not(.live,.cutting) #panel .sceneBar #punkRun{min-width:94px}
+ body.remote:not(.live,.cutting) #panel #musicInfo{display:none}
+ body.remote:not(.live,.cutting) #panel #assistToggle{min-width:67px}
+ body.remote:not(.live,.cutting) #panel #quickColor i{display:none}
+ body.remote:not(.live,.cutting) #panel #tone i{width:13px}
+ body.remote:not(.live,.cutting) #panel #tone{max-width:118px}
+}
+@media(min-width:761px) and (max-height:690px){
+ body.remote:not(.live,.cutting) main{grid-template-rows:44px 36px 0 35px 41px 39px minmax(0,1fr);gap:4px 8px;padding:3px 8px}
+ body.remote:not(.live,.cutting) #panel .transport{padding-block:3px}
+ body.remote:not(.live,.cutting) #panel nav button{height:36px;min-height:36px}
+ body #panel .program>div{padding:5px;gap:4px}
+ body #panel #groups button,body #panel .program .rackTitle button,body #panel .selectBar button{min-height:29px}
+ body #panel #ids{grid-template-rows:repeat(var(--rows),minmax(39px,1fr));gap:3px}
+ body #panel #ids button{min-height:39px}
+ #panel #info{display:none}
+ body #panel #params label input{height:23px}
+ body #panel #programOnly{padding-top:5px;gap:5px}
+ body #panel #unitLevel,body #panel :is(.unitStrip,.unitActions) button{min-height:33px;height:33px}
+ #lights #sliders{grid-template-rows:repeat(5,minmax(45px,1fr))}
+ body #panel #sliders label{padding-block:2px}
+ body #panel #sliders input{height:25px}
+}
+@media(max-width:760px){
+ body.live.takeover #panel>section#patch{margin:6px 0}
+}
